@@ -5,203 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Roadmap &#8212; Bacharelado em F&#237;sica UFABC</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0e1a;--surf:#111827;--surf2:#1c2535;--bord:#2a3650;--acc:#3b82f6;--acc2:#f59e0b;--grn:#10b981;--pur:#8b5cf6;--red:#ef4444;--txt:#e2e8f0;--mut:#64748b;--mono:'Space Mono',monospace;--sans:'DM Sans',sans-serif}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--txt);font-family:var(--sans);min-height:100vh;overflow-x:hidden}
-header{padding:1.25rem 2rem;border-bottom:1px solid var(--bord);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;position:sticky;top:0;background:rgba(10,14,26,.95);backdrop-filter:blur(16px);z-index:100}
-.logo{display:flex;align-items:center;gap:.75rem}
-.logo-icon{width:36px;height:36px;background:var(--acc);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:700;font-size:.8rem;color:#fff;flex-shrink:0}
-h1{font-family:var(--mono);font-size:.9rem;font-weight:700;line-height:1.2}
-h1 span{display:block;font-size:.68rem;font-weight:400;color:var(--mut);font-family:var(--sans);margin-top:2px}
-.hlinks{display:flex;gap:.5rem;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.38rem .8rem;border-radius:6px;font-size:.76rem;font-family:var(--mono);cursor:pointer;text-decoration:none;transition:all .15s;border:1px solid var(--bord);color:var(--mut)}
-.btn:hover{border-color:var(--acc);color:var(--acc)}
-.nav-tabs{display:flex;border-bottom:1px solid var(--bord);background:var(--surf);position:sticky;top:67px;z-index:90}
-.nav-tab{padding:.75rem 1.6rem;font-family:var(--mono);font-size:.78rem;cursor:pointer;border-bottom:2px solid transparent;color:var(--mut);transition:all .15s;user-select:none;display:flex;align-items:center;gap:.4rem}
-.nav-tab.active{color:var(--txt);border-bottom-color:var(--acc);background:rgba(59,130,246,.05)}
-.nav-tab:hover:not(.active){color:var(--txt)}
-.page{display:none}.page.active{display:block}
-
-/* INTRO */
-.intro-wrap{max-width:1100px;margin:0 auto;padding:2.5rem 2rem 4rem}
-.intro-hero{text-align:center;padding:2rem 0 2.5rem;border-bottom:1px solid var(--bord);margin-bottom:2.5rem}
-.intro-hero-tag{font-family:var(--mono);font-size:.7rem;color:var(--acc);letter-spacing:.15em;text-transform:uppercase;margin-bottom:.75rem}
-.intro-title{font-size:2.4rem;font-weight:700;letter-spacing:-.02em;line-height:1.1;background:linear-gradient(135deg,#e2e8f0 0%,#94a3b8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.9rem}
-.intro-sub{font-size:.97rem;color:var(--mut);max-width:520px;margin:0 auto 1.5rem;line-height:1.65}
-.intro-quote{max-width:480px;margin:.5rem auto 0;font-size:.92rem;font-style:italic;color:#64748b;border-left:2px solid var(--bord);padding-left:1rem;text-align:left}
-.intro-quote cite{display:block;font-size:.78rem;font-style:normal;margin-top:.4rem;color:var(--mut);font-family:var(--mono)}
-.intro-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem;margin-bottom:2.5rem}
-.intro-card{background:var(--surf);border:1px solid var(--bord);border-radius:12px;padding:1.5rem;transition:border-color .2s}
-.intro-card:hover{border-color:rgba(59,130,246,.25)}
-.intro-card-highlight{border-color:rgba(245,158,11,.25);background:rgba(245,158,11,.04)}
-.intro-card-highlight:hover{border-color:rgba(245,158,11,.45)}
-.intro-card-wide{grid-column:1/-1}
-.intro-card-icon{font-size:1.6rem;margin-bottom:.75rem}
-.intro-card h3{font-family:var(--mono);font-size:.85rem;font-weight:700;color:var(--txt);margin-bottom:.75rem}
-.intro-card p{font-size:.84rem;color:#94a3b8;line-height:1.7;margin-bottom:.6rem}
-.intro-card p:last-child{margin-bottom:0}
-.intro-card ul{padding-left:1.1rem;display:flex;flex-direction:column;gap:.35rem}
-.intro-card li{font-size:.83rem;color:#94a3b8;line-height:1.6}
-.intro-card strong{color:var(--txt)}
-.advice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:.5rem}
-.advice-item{background:var(--surf2);border:1px solid var(--bord);border-radius:8px;padding:1rem}
-.advice-tag{display:inline-block;font-family:var(--mono);font-size:.62rem;color:var(--acc);border:1px solid rgba(59,130,246,.3);border-radius:4px;padding:.15rem .5rem;margin-bottom:.5rem;letter-spacing:.06em}
-.advice-item p{font-size:.8rem;color:#94a3b8;line-height:1.65;margin:0}
-.intro-cta{display:block;width:fit-content;margin:0 auto;padding:.75rem 2rem;background:var(--acc);color:#fff;border-radius:8px;font-family:var(--mono);font-size:.85rem;cursor:pointer;transition:all .2s;text-align:center}
-.intro-cta:hover{background:#2563eb;transform:translateY(-1px)}
-
-/* ROADMAP */
-.infobar{padding:.6rem 2rem;background:rgba(59,130,246,.07);border-bottom:1px solid var(--bord);font-size:.75rem;color:var(--mut);font-family:var(--mono);display:flex;gap:1.5rem;flex-wrap:wrap}
-.infobar strong{color:var(--acc)}
-.legend{display:flex;flex-wrap:wrap;gap:1rem;padding:.75rem 2rem;font-size:.74rem;color:var(--mut);font-family:var(--mono);border-bottom:1px solid var(--bord)}
-.legend-item{display:flex;align-items:center;gap:.4rem}
-.ldot{width:10px;height:10px;border-radius:3px}
-.subtabs{display:flex;padding:1.25rem 2rem 0;border-bottom:1px solid var(--bord)}
-.subtab{padding:.55rem 1.3rem;font-family:var(--mono);font-size:.77rem;cursor:pointer;border-bottom:2px solid transparent;color:var(--mut);transition:all .15s;user-select:none}
-.subtab.active{color:var(--txt);border-bottom-color:var(--grn)}
-.subtab:hover:not(.active){color:var(--txt)}
-.roadmap{padding:1.75rem 2rem;display:none}.roadmap.active{display:block}
-.quad-row{display:flex;gap:1rem;margin-bottom:.5rem;align-items:flex-start}
-.quad-label{width:52px;min-width:52px;font-family:var(--mono);font-size:.63rem;color:var(--mut);padding-top:1rem;text-align:right;line-height:1.3}
-.quad-label strong{display:block;font-size:.88rem;color:var(--txt);font-weight:700}
-.disciplines{display:flex;flex-wrap:wrap;gap:.5rem;flex:1}
-.disc{padding:.6rem .85rem;border-radius:8px;border:1px solid var(--bord);background:var(--surf);cursor:pointer;transition:all .18s;max-width:210px;min-width:140px}
-.disc:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.4)}
-.disc-code{font-family:var(--mono);font-size:.6rem;color:var(--mut);margin-bottom:.25rem;letter-spacing:.04em}
-.disc-name{font-size:.78rem;font-weight:500;line-height:1.35;color:var(--txt)}
-.disc-credits{font-family:var(--mono);font-size:.6rem;color:var(--mut);margin-top:.35rem}
-.cat-bct{border-left:3px solid var(--grn)}.cat-bct:hover{border-color:var(--grn);background:rgba(16,185,129,.05)}
-.cat-obrig{border-left:3px solid var(--acc)}.cat-obrig:hover{border-color:var(--acc);background:rgba(59,130,246,.05)}
-.cat-pesq{border-left:3px solid var(--acc2)}.cat-pesq:hover{border-color:var(--acc2);background:rgba(245,158,11,.05)}
-.cat-opt{border-left:3px solid var(--pur)}.cat-opt:hover{border-color:var(--pur)}
-.cat-hum{border-left:3px solid var(--red)}.cat-hum:hover{border-color:var(--red);background:rgba(239,68,68,.05)}
-.phase-divider{display:flex;align-items:center;gap:1rem;margin:1.5rem 0;padding-left:68px}
-.phase-divider span{font-family:var(--mono);font-size:.68rem;color:var(--mut);white-space:nowrap;padding:.2rem .6rem;border:1px solid var(--bord);border-radius:4px}
-.phase-divider::after{content:'';flex:1;height:1px;background:var(--bord)}
-.quad-arrow{display:flex;padding-left:68px;margin-bottom:.5rem}
-.quad-arrow::before{content:'↓';color:var(--bord);font-size:1rem;margin-left:.5rem}
-
-/* OL PAGE */
-.ol-wrap{max-width:1000px;margin:0 auto;padding:2rem 2rem 4rem}
-.ol-header{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;margin-bottom:1.75rem;flex-wrap:wrap}
-.ol-pretitle{font-family:var(--mono);font-size:.68rem;color:var(--acc);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem}
-.ol-title{font-size:1.8rem;font-weight:700;color:var(--txt);margin-bottom:.5rem}
-.ol-sub{font-size:.83rem;color:var(--mut);line-height:1.6;max-width:520px}
-.ol-sub strong{color:var(--txt)}
-.ol-stats{display:flex;gap:1rem;flex-shrink:0}
-.ol-stat{background:var(--surf);border:1px solid var(--bord);border-radius:10px;padding:.75rem 1.25rem;text-align:center}
-.ol-stat-n{display:block;font-family:var(--mono);font-size:1.6rem;font-weight:700;color:var(--acc)}
-.ol-stat-l{display:block;font-size:.7rem;color:var(--mut);font-family:var(--mono);margin-top:2px}
-.ol-filter-bar{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
-.ol-search{flex:1;background:var(--surf);border:1px solid var(--bord);border-radius:8px;padding:.6rem 1rem;font-size:.84rem;color:var(--txt);font-family:var(--sans);outline:none;transition:border-color .15s}
-.ol-search::placeholder{color:var(--mut)}
-.ol-search:focus{border-color:var(--acc)}
-.ol-count{font-family:var(--mono);font-size:.7rem;color:var(--mut);white-space:nowrap}
-.ol-table-wrap{border:1px solid var(--bord);border-radius:10px;overflow:hidden;margin-bottom:1rem}
-.ol-table{width:100%;border-collapse:collapse}
-.ol-table thead{background:var(--surf2)}
-.ol-table th{padding:.65rem 1rem;text-align:left;font-family:var(--mono);font-size:.65rem;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--bord)}
-.ol-table td{padding:.6rem 1rem;font-size:.81rem;border-bottom:1px solid rgba(42,54,80,.5);vertical-align:middle}
-.ol-table tbody tr:last-child td{border-bottom:none}
-.ol-table tbody tr:hover{background:rgba(59,130,246,.04)}
-.ol-code{font-family:var(--mono);font-size:.68rem;color:var(--mut);white-space:nowrap}
-.ol-nome{color:var(--txt);font-weight:500}
-.ol-cr,.ol-h,.ol-reg{font-family:var(--mono);font-size:.7rem;color:var(--mut);white-space:nowrap}
-.ol-note{font-size:.77rem;color:var(--mut);font-style:italic;padding:.5rem .25rem}
-tr.ol-hidden{display:none}
-
-/* MODAL */
-.overlay{position:fixed;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(8px);z-index:200;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .2s}
-.overlay.open{opacity:1;pointer-events:all}
-.modal{background:var(--surf);border:1px solid var(--bord);border-radius:16px;width:100%;max-width:560px;max-height:92vh;overflow-y:auto;transform:translateY(16px);transition:transform .22s;display:flex;flex-direction:column}
-.overlay.open .modal{transform:translateY(0)}
-.modal-head{padding:1.75rem 1.75rem 1.25rem;border-bottom:1px solid var(--bord);position:relative}
-.mstripe{position:absolute;top:0;left:0;right:0;height:3px;border-radius:16px 16px 0 0}
-.s-bct{background:var(--grn)}.s-obrig{background:var(--acc)}.s-pesq{background:var(--acc2)}.s-hum{background:var(--red)}
-.mclose{position:absolute;top:1rem;right:1rem;background:var(--surf2);border:1px solid var(--bord);color:var(--mut);cursor:pointer;border-radius:6px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:.95rem;line-height:1;transition:all .15s}
-.mclose:hover{color:var(--txt)}
-.mbadge{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.63rem;color:var(--mut);margin-bottom:.5rem;margin-top:.4rem}
-.mpill{padding:.12rem .5rem;border-radius:20px;font-size:.6rem;font-family:var(--mono);border:1px solid}
-.mtitle{font-size:1.15rem;font-weight:700;line-height:1.3;color:var(--txt);padding-right:2.5rem;margin-bottom:.75rem}
-.mchips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{padding:.18rem .6rem;border-radius:5px;font-family:var(--mono);font-size:.63rem;background:var(--surf2);color:var(--mut);border:1px solid var(--bord)}
-.mbody{padding:1.25rem 1.75rem;display:flex;flex-direction:column;gap:1rem}
-.msec h3{font-family:var(--mono);font-size:.62rem;color:var(--mut);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.45rem}
-.msec p{font-size:.82rem;line-height:1.7;color:#94a3b8}
-.recbox{background:var(--surf2);border:1px solid var(--bord);border-radius:8px;padding:.65rem 1rem;font-size:.8rem;color:#94a3b8;line-height:1.6;font-style:italic}
-.blist{list-style:none;display:flex;flex-direction:column;gap:.3rem}
-.blist li{font-size:.77rem;line-height:1.5;color:#64748b;padding-left:.9rem;position:relative}
-.blist li::before{content:'·';position:absolute;left:0;color:var(--bord)}
-.mactions{display:flex;gap:.6rem;flex-wrap:wrap;padding:.75rem 1.75rem 1.5rem}
-.btn-next{background:rgba(59,130,246,.1);border-color:var(--acc);color:var(--acc)}
-.btn-next:hover{background:rgba(59,130,246,.2)}
-::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--bord);border-radius:3px}
-@media(max-width:640px){.roadmap{padding:1rem}.disc{min-width:120px;max-width:160px}header{padding:1rem}header h1 span{display:none}.intro-title{font-size:1.8rem}.intro-wrap{padding:1.5rem 1rem 3rem}.ol-wrap{padding:1.5rem 1rem 3rem}.ol-header{flex-direction:column}.ol-stats{width:100%}.ol-table th:nth-child(4),.ol-table td:nth-child(4){display:none}}
-
-/* CR TRACKER */
-.cr-wrap{max-width:960px;margin:0 auto;padding:2rem 2rem 4rem}
-.cr-header{margin-bottom:2rem}
-.cr-pretitle{font-family:var(--mono);font-size:.68rem;color:var(--acc);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem}
-.cr-title{font-size:1.8rem;font-weight:700;color:var(--txt);margin-bottom:.5rem}
-.cr-sub{font-size:.83rem;color:var(--mut);line-height:1.6;max-width:580px}
-.cr-gauge-wrap{background:var(--surf);border:1px solid var(--bord);border-radius:14px;padding:2rem;margin-bottom:1.5rem;text-align:center}
-.cr-big{font-family:var(--mono);font-size:4rem;font-weight:700;line-height:1;transition:color .3s}
-.cr-big.cr-ok{color:var(--grn)}
-.cr-big.cr-warn{color:var(--acc2)}
-.cr-big.cr-bad{color:var(--red)}
-.cr-label{font-size:.78rem;color:var(--mut);font-family:var(--mono);margin-top:.3rem;margin-bottom:1.2rem}
-.cr-bar-outer{height:14px;background:var(--surf2);border-radius:7px;overflow:hidden;margin:0 auto;max-width:500px;border:1px solid var(--bord)}
-.cr-bar-inner{height:100%;border-radius:7px;transition:width .4s cubic-bezier(.4,0,.2,1),background .3s}
-.cr-targets{display:flex;justify-content:center;gap:2rem;margin-top:.75rem;font-family:var(--mono);font-size:.68rem;color:var(--mut)}
-.cr-target-marker{display:flex;align-items:center;gap:.3rem}
-.cr-target-dot{width:8px;height:8px;border-radius:50%}
-.cr-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
-@media(max-width:600px){.cr-grid{grid-template-columns:1fr}}
-.cr-panel{background:var(--surf);border:1px solid var(--bord);border-radius:12px;padding:1.5rem}
-.cr-panel h3{font-family:var(--mono);font-size:.75rem;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem}
-.cr-disc-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
-.cr-disc-name{flex:1;font-size:.82rem;color:var(--txt);line-height:1.3}
-.cr-disc-cr{font-family:var(--mono);font-size:.68rem;color:var(--mut);width:30px;text-align:right;flex-shrink:0}
-.cr-select{background:var(--surf2);border:1px solid var(--bord);border-radius:6px;color:var(--txt);font-family:var(--mono);font-size:.7rem;padding:.25rem .5rem;cursor:pointer;outline:none;transition:border-color .15s}
-.cr-select:focus{border-color:var(--acc)}
-.cr-select option{background:var(--surf)}
-.cr-total-row{display:flex;justify-content:space-between;align-items:center;padding-top:.75rem;border-top:1px solid var(--bord);margin-top:.5rem;font-family:var(--mono);font-size:.75rem;color:var(--mut)}
-.cr-total-val{color:var(--txt);font-weight:700}
-.cr-info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem}
-@media(max-width:600px){.cr-info-grid{grid-template-columns:1fr 1fr}}
-.cr-info-card{background:var(--surf);border:1px solid var(--bord);border-radius:10px;padding:1rem;text-align:center}
-.cr-info-n{font-family:var(--mono);font-size:1.4rem;font-weight:700;color:var(--acc)}
-.cr-info-l{font-size:.68rem;color:var(--mut);font-family:var(--mono);margin-top:2px}
-.cr-hint{background:rgba(59,130,246,.06);border:1px solid rgba(59,130,246,.2);border-radius:8px;padding:.85rem 1.1rem;font-size:.8rem;color:#94a3b8;line-height:1.7;font-style:italic}
-.cr-hint strong{color:var(--txt);font-style:normal}
-
-/* OL CARD GRID */
-.ol-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.85rem;margin-bottom:1rem}
-.ol-card{background:var(--surf);border:1px solid var(--bord);border-radius:10px;padding:1rem 1.1rem;cursor:pointer;transition:all .18s;display:flex;flex-direction:column;gap:.4rem}
-.ol-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.35);border-color:rgba(59,130,246,.3)}
-.ol-card-code{font-family:var(--mono);font-size:.6rem;color:var(--mut)}
-.ol-card-name{font-size:.82rem;font-weight:600;color:var(--txt);line-height:1.35}
-.ol-card-meta{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap;margin-top:.1rem}
-.ol-card-cr{font-family:var(--mono);font-size:.62rem;color:var(--mut)}
-
-</style>
+<link rel="stylesheet" href="styles.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
 <body>
 <header>
   <div class="logo">
-    <div class="logo-icon">F&#237;s</div>
+    <div class="logo-icon"><i data-lucide="atom"></i></div>
     <h1>Bacharelado em F&#237;sica &#183; UFABC<span>Roadmap Curricular &#183; PPC 2023</span></h1>
   </div>
   <div class="hlinks">
-    <a class="btn" href="https://ufabcnext.com" target="_blank">&#128202; NEXT</a>
-    <a class="btn" href="https://prograd.ufabc.edu.br/catalogos-de-disciplinas" target="_blank">&#128218; Cat&#225;logo</a>
+    <a class="btn" href="https://ufabcnext.com" target="_blank"><i data-lucide="bar-chart-2"></i> NEXT</a>
+    <a class="btn" href="https://prograd.ufabc.edu.br/catalogos-de-disciplinas" target="_blank"><i data-lucide="book-open"></i> Cat&#225;logo</a>
   </div>
 </header>
 <div class="nav-tabs">
-  <div class="nav-tab active" onclick="switchPage('intro')">&#128196; Guia &amp; Conselhos</div>
-  <div class="nav-tab" onclick="switchPage('roadmap')">&#127760; Roadmap</div>
-  <div class="nav-tab" onclick="switchPage('ol')">&#128203; Op&#231;&#245;es Limitadas</div>
+  <button class="nav-tab active" onclick="switchPage('intro')"><i data-lucide="book-marked"></i> Guia &amp; Conselhos</button>
+  <button class="nav-tab" onclick="switchPage('roadmap')"><i data-lucide="git-branch"></i> Roadmap</button>
+  <button class="nav-tab" onclick="switchPage('ol')"><i data-lucide="list"></i> Op&#231;&#245;es Limitadas</button>
 </div>
 
 <div class="page active" id="page-intro">
@@ -219,15 +40,15 @@ tr.ol-hidden{display:none}
 
     <div class="intro-grid">
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#127979;</div>
+      <div class="intro-card" style="--i:0">
+        <div class="intro-card-icon"><i data-lucide="landmark"></i></div>
         <h3>O sistema UFABC</h3>
         <p>A UFABC usa o sistema de <strong>quadrimestres</strong>: s&#227;o 3 per&#237;odos por ano (Q1, Q2, Q3), cada um com ~16 semanas. Isso significa um ritmo mais acelerado que semestres &#8212; as disciplinas terminam mais r&#225;pido, mas tamb&#233;m come&#231;am mais r&#225;pido.</p>
         <p>O curso &#233; dividido em duas fases: o <strong>BC&amp;T</strong> (Bacharelado em Ci&#234;ncia e Tecnologia, 3 anos) e a <strong>especializa&#231;&#227;o em F&#237;sica</strong> (mais 2 anos). Voc&#234; precisa concluir o BC&amp;T antes de pegar as disciplinas espec&#237;ficas de F&#237;sica.</p>
       </div>
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#128218;</div>
+      <div class="intro-card" style="--i:1">
+        <div class="intro-card-icon"><i data-lucide="clock"></i></div>
         <h3>Cr&#233;ditos e carga hor&#225;ria</h3>
         <p>Cada cr&#233;dito equivale a <strong>12 horas</strong> de aula por quadrimestre. Uma disciplina de 4 cr&#233;ditos (4T-0P) tem 48h de aula &#8212; muito conte&#250;do em poucos meses.</p>
         <p>Al&#233;m das disciplinas curriculares, voc&#234; precisa cumprir:</p>
@@ -237,38 +58,38 @@ tr.ol-hidden{display:none}
         </ul>
       </div>
 
-      <div class="intro-card intro-card-highlight">
-        <div class="intro-card-icon">&#128161;</div>
+      <div class="intro-card intro-card-highlight" style="--i:2">
+        <div class="intro-card-icon"><i data-lucide="heart"></i></div>
         <h3>N&#227;o se compare. V&#225; no seu tempo.</h3>
         <p>O ritmo aqui &#233; muito doido. Cada pessoa chega com uma base diferente, tem responsabilidades diferentes fora da universidade, aprende de formas diferentes.</p>
         <p>Vai ter colega que fecha quadrimestre com 6 disciplinas e CR alto. Vai ter quem lute com 3. <strong>Os dois caminhos s&#227;o v&#225;lidos.</strong> O que importa &#233; que voc&#234; entenda a f&#237;sica de verdade, n&#227;o que voc&#234; a entenda mais r&#225;pido que algu&#233;m.</p>
         <p>Trancar uma disciplina n&#227;o &#233; fracasso. Pedir ajuda n&#227;o &#233; fraqueza. Refazer uma materia &#233; muitas vezes a melhor coisa que pode acontecer pra sua forma&#231;&#227;o.</p>
       </div>
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#9889;</div>
+      <div class="intro-card" style="--i:3">
+        <div class="intro-card-icon"><i data-lucide="zap"></i></div>
         <h3>Ritmo e intensidade</h3>
         <p>F&#237;sica na UFABC &#233; puxado. A fase BC&amp;T j&#225; exige 4&#8211;6 disciplinas simult&#226;neas por quadrimestre. Na fase espec&#237;fica, disciplinas como <strong>&#193;lgebra Linear</strong> (6 cr&#233;ditos!) e as Qu&#226;nticas e Cl&#225;ssicas s&#227;o densas por natureza.</p>
         <p>Uma carga de <strong>20&#8211;24 cr&#233;ditos/quadrimestre</strong> &#233; consider&#225;vel. A maioria dos alunos que vai bem estuda as mat&#233;rias <em>antes</em> das aulas e revisa ap&#243;s cada aula &#8212; n&#227;o d&#225; pra deixar acumular.</p>
       </div>
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#128270;</div>
+      <div class="intro-card" style="--i:4">
+        <div class="intro-card-icon"><i data-lucide="compass"></i></div>
         <h3>Perfis: qual escolher?</h3>
         <p>O <strong>Perfil Interdisciplinar</strong> &#233; mais flex&#237;vel: voc&#234; tem mais espa&#231;o para op&#231;&#245;es limitadas e livres nos Q7&#8211;Q12, podendo explorar outras &#225;reas ou montar uma trilha pr&#243;pria.</p>
         <p>O <strong>Perfil F&#237;sico-Pesquisador</strong> &#233; para quem quer seguir p&#243;s-gradua&#231;&#227;o em F&#237;sica. Ele inclui Mec&#226;nica Cl&#225;ssica II e III, Eletromagnetismo II e III, Mec&#226;nica Estat&#237;stica I e II, e Qu&#226;ntica III e IV &#8212; uma forma&#231;&#227;o te&#243;rica bem mais completa, por&#233;m exigente.</p>
-        <p>&#128161; Se voc&#234; ainda n&#227;o sabe, v&#225; pelo interdisciplinar e mude depois &#8212; &#233; mais f&#225;cil que o contr&#225;rio.</p>
+        <p>Se voc&#234; ainda n&#227;o sabe, v&#225; pelo interdisciplinar e mude depois &#8212; &#233; mais f&#225;cil que o contr&#225;rio.</p>
       </div>
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#128200;</div>
+      <div class="intro-card" style="--i:5">
+        <div class="intro-card-icon"><i data-lucide="trending-up"></i></div>
         <h3>Inicia&#231;&#227;o Cient&#237;fica (IC)</h3>
         <p>A UFABC tem uma cultura forte de IC desde cedo &#8212; o programa <strong>PDPD</strong> (Pesquisando Desde o Primeiro Dia) permite entrar em grupos de pesquisa j&#225; no 1&#186; quadrimestre.</p>
         <p>IC conta para as <strong>Atividades Complementares</strong> e, mais importante, &#233; o que abre portas para mestrado e doutorado. Entre cedo, mesmo que seja s&#243; para conhecer o ambiente de pesquisa.</p>
       </div>
 
-      <div class="intro-card">
-        <div class="intro-card-icon">&#128203;</div>
+      <div class="intro-card" style="--i:6">
+        <div class="intro-card-icon"><i data-lucide="shield"></i></div>
         <h3>Regras importantes</h3>
         <ul>
           <li><strong>CR (Coeficiente de Rendimento):</strong> escala de 0 a 4. Para se manter bem, mire CR &ge; 2,7.</li>
@@ -279,8 +100,8 @@ tr.ol-hidden{display:none}
         </ul>
       </div>
 
-      <div class="intro-card intro-card-wide">
-        <div class="intro-card-icon">&#129504;</div>
+      <div class="intro-card intro-card-wide" style="--i:7">
+        <div class="intro-card-icon"><i data-lucide="brain"></i></div>
         <h3>Conselhos pr&#225;ticos</h3>
         <div class="advice-grid">
           <div class="advice-item">
@@ -312,9 +133,9 @@ tr.ol-hidden{display:none}
 
     </div>
 
-    <div class="intro-cta" onclick="switchPage('roadmap')">
-      Ver o Roadmap Completo &#8594;
-    </div>
+    <button class="intro-cta" onclick="switchPage('roadmap')">
+      Ver o Roadmap Completo <i data-lucide="arrow-right"></i>
+    </button>
 
   </div>
 </div>
@@ -325,7 +146,13 @@ tr.ol-hidden{display:none}
     <span><strong>20</strong> cr. op&#231;&#227;o limitada</span>
     <span><strong>24</strong> cr. livres</span>
     <span><strong>2.570h</strong> total</span>
-    <span>&#8599; Clique em qualquer disciplina para detalhes</span>
+    <span><i data-lucide="mouse-pointer-2"></i> Clique em qualquer disciplina para detalhes</span>
+  </div>
+  <div class="progress-wrap" id="roadmap-progress">
+    <span>Progresso: <span class="progress-count" id="progress-count">0</span> cursadas</span>
+    <div class="progress-bar-outer">
+      <div class="progress-bar-inner" id="progress-bar" style="width:0%"></div>
+    </div>
   </div>
   <div class="legend">
     <div class="legend-item"><div class="ldot" style="background:var(--grn)"></div>BC&amp;T</div>
@@ -335,109 +162,109 @@ tr.ol-hidden{display:none}
     <div class="legend-item"><div class="ldot" style="background:var(--pur)"></div>Op&#231;&#227;o Limitada/Livre</div>
   </div>
   <div class="subtabs">
-    <div class="subtab active" onclick="switchTab('inter')">&#128300; Perfil Interdisciplinar</div>
-    <div class="subtab" onclick="switchTab('pesq')">&#128301; Perfil F&#237;sico-Pesquisador</div>
+    <button class="subtab active" onclick="switchTab('inter')"><i data-lucide="layers"></i> Perfil Interdisciplinar</button>
+    <button class="subtab" onclick="switchTab('pesq')"><i data-lucide="flask-conical"></i> Perfil F&#237;sico-Pesquisador</button>
   </div>
   <div class="roadmap active" id="roadmap-inter">
-  <div class="phase-divider"><span>&#9658; FASE BC&amp;T &#8212; 1&#186; ao 4&#186; quadrimestre</span></div>
+  <div class="phase-divider"><span><i data-lucide="chevron-right"></i> FASE BC&amp;T &#8212; 1&#186; ao 4&#186; quadrimestre</span></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q1</strong>18 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCS0001-25')"><div class="disc-code">BCS0001-25</div><div class="disc-name">Base Experimental das Ciências Naturais</div><div class="disc-credits">6 cr. · 0T-3P-3E</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIK0102-15')"><div class="disc-code">BIK0102-15</div><div class="disc-name">Estrutura da Matéria</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIS0003-15')"><div class="disc-code">BIS0003-15</div><div class="disc-name">Bases Matemáticas</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIL0304-15')"><div class="disc-code">BIL0304-15</div><div class="disc-name">Evolução e Diversificação da Vida na Terra</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIS0005-15')"><div class="disc-code">BIS0005-15</div><div class="disc-name">Bases Computacionais da Ciência</div><div class="disc-credits">2 cr. · 0T-2P</div></div>
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 1</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCS0001-25" data-tooltip="Base Experimental das Ciências Naturais" onclick="openModal('BCS0001-25')"><div class="disc-code">BCS0001-25</div><div class="disc-name">Base Experimental das Ciências Naturais</div><div class="disc-credits">6 cr. · 0T-3P-3E</div></div>
+      <div class="disc cat-bct" data-code="BIK0102-15" data-tooltip="Estrutura da Matéria" onclick="openModal('BIK0102-15')"><div class="disc-code">BIK0102-15</div><div class="disc-name">Estrutura da Matéria</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BIS0003-15" data-tooltip="Bases Matemáticas" onclick="openModal('BIS0003-15')"><div class="disc-code">BIS0003-15</div><div class="disc-name">Bases Matemáticas</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BIL0304-15" data-tooltip="Evolução e Diversificação da Vida na Terra" onclick="openModal('BIL0304-15')"><div class="disc-code">BIL0304-15</div><div class="disc-name">Evolução e Diversificação da Vida na Terra</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BIS0005-15" data-tooltip="Bases Computacionais da Ciência" onclick="openModal('BIS0005-15')"><div class="disc-code">BIS0005-15</div><div class="disc-name">Bases Computacionais da Ciência</div><div class="disc-credits">2 cr. · 0T-2P</div></div>
+      <div class="disc cat-hum" data-code="HUM-BCT" data-tooltip="Humanidades 1" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 1</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q2</strong>18 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0504-15')"><div class="disc-code">BCM0504-15</div><div class="disc-name">Natureza da Informação</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0204-15')"><div class="disc-code">BCJ0204-15</div><div class="disc-name">Fenômenos Mecânicos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0402-15')"><div class="disc-code">BCN0402-15</div><div class="disc-name">Funções de Uma Variável</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0404-15')"><div class="disc-code">BCN0404-15</div><div class="disc-name">Geometria Analítica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCL0306-15')"><div class="disc-code">BCL0306-15</div><div class="disc-name">Biodiversidade: Interações entre organismos e</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCM0504-15" data-tooltip="Natureza da Informação" onclick="openModal('BCM0504-15')"><div class="disc-code">BCM0504-15</div><div class="disc-name">Natureza da Informação</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCJ0204-15" data-tooltip="Fenômenos Mecânicos" onclick="openModal('BCJ0204-15')"><div class="disc-code">BCJ0204-15</div><div class="disc-name">Fenômenos Mecânicos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
+      <div class="disc cat-bct" data-code="BCN0402-15" data-tooltip="Funções de Uma Variável" onclick="openModal('BCN0402-15')"><div class="disc-code">BCN0402-15</div><div class="disc-name">Funções de Uma Variável</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCN0404-15" data-tooltip="Geometria Analítica" onclick="openModal('BCN0404-15')"><div class="disc-code">BCN0404-15</div><div class="disc-name">Geometria Analítica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCL0306-15" data-tooltip="Biodiversidade: Interações entre organismos e" onclick="openModal('BCL0306-15')"><div class="disc-code">BCL0306-15</div><div class="disc-name">Biodiversidade: Interações entre organismos e</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q3</strong>17 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0505-22')"><div class="disc-code">BCM0505-22</div><div class="disc-name">Processamento da Informação</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0205-15')"><div class="disc-code">BCJ0205-15</div><div class="disc-name">Fenômenos Térmicos</div><div class="disc-credits">4 cr. · 3T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0407-15')"><div class="disc-code">BCN0407-15</div><div class="disc-name">Funções de Várias Variáveis</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCL0307-15')"><div class="disc-code">BCL0307-15</div><div class="disc-name">Transformações Químicas</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
+      <div class="disc cat-bct" data-code="BCM0505-22" data-tooltip="Processamento da Informação" onclick="openModal('BCM0505-22')"><div class="disc-code">BCM0505-22</div><div class="disc-name">Processamento da Informação</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-bct" data-code="BCJ0205-15" data-tooltip="Fenômenos Térmicos" onclick="openModal('BCJ0205-15')"><div class="disc-code">BCJ0205-15</div><div class="disc-name">Fenômenos Térmicos</div><div class="disc-credits">4 cr. · 3T-1P</div></div>
+      <div class="disc cat-bct" data-code="BCN0407-15" data-tooltip="Funções de Várias Variáveis" onclick="openModal('BCN0407-15')"><div class="disc-code">BCN0407-15</div><div class="disc-name">Funções de Várias Variáveis</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCL0307-15" data-tooltip="Transformações Químicas" onclick="openModal('BCL0307-15')"><div class="disc-code">BCL0307-15</div><div class="disc-name">Transformações Químicas</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q4</strong>19 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0506-15')"><div class="disc-code">BCM0506-15</div><div class="disc-name">Comunicação e Redes</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0203-15')"><div class="disc-code">BCJ0203-15</div><div class="disc-name">Fenômenos Eletromagnéticos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0405-15')"><div class="disc-code">BCN0405-15</div><div class="disc-name">Introdução às Equações Diferenciais Ordinárias</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIN0406-15')"><div class="disc-code">BIN0406-15</div><div class="disc-name">Introdução à Probabilidade e à Estatística</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP010-23')"><div class="disc-code">NHBP010-23</div><div class="disc-name">Óptica e Relatividade</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCM0506-15" data-tooltip="Comunicação e Redes" onclick="openModal('BCM0506-15')"><div class="disc-code">BCM0506-15</div><div class="disc-name">Comunicação e Redes</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCJ0203-15" data-tooltip="Fenômenos Eletromagnéticos" onclick="openModal('BCJ0203-15')"><div class="disc-code">BCJ0203-15</div><div class="disc-name">Fenômenos Eletromagnéticos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
+      <div class="disc cat-bct" data-code="BCN0405-15" data-tooltip="Introdução às Equações Diferenciais Ordinárias" onclick="openModal('BCN0405-15')"><div class="disc-code">BCN0405-15</div><div class="disc-name">Introdução às Equações Diferenciais Ordinárias</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BIN0406-15" data-tooltip="Introdução à Probabilidade e à Estatística" onclick="openModal('BIN0406-15')"><div class="disc-code">BIN0406-15</div><div class="disc-name">Introdução à Probabilidade e à Estatística</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP010-23" data-tooltip="Óptica e Relatividade" onclick="openModal('NHBP010-23')"><div class="disc-code">NHBP010-23</div><div class="disc-name">Óptica e Relatividade</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
-  <div class="phase-divider"><span>&#9658; FASE F&#205;SICA &#8212; 5&#186; ao 9&#186; quadrimestre</span></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
+  <div class="phase-divider"><span><i data-lucide="chevron-right"></i> FASE F&#205;SICA &#8212; 5&#186; ao 9&#186; quadrimestre</span></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q5</strong>20 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCK0103-15')"><div class="disc-code">BCK0103-15</div><div class="disc-name">Física Quântica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('MCTB001-17')"><div class="disc-code">MCTB001-17</div><div class="disc-name">Álgebra Linear</div><div class="disc-credits">6 cr. · 6T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3049-15')"><div class="disc-code">NHT3049-15</div><div class="disc-name">Princípios de Termodinâmica</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP001-23')"><div class="disc-code">NHBP001-23</div><div class="disc-name">Física Experimental I</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 2</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCK0103-15" data-tooltip="Física Quântica" onclick="openModal('BCK0103-15')"><div class="disc-code">BCK0103-15</div><div class="disc-name">Física Quântica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-obrig" data-code="MCTB001-17" data-tooltip="Álgebra Linear" onclick="openModal('MCTB001-17')"><div class="disc-code">MCTB001-17</div><div class="disc-name">Álgebra Linear</div><div class="disc-credits">6 cr. · 6T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3049-15" data-tooltip="Princípios de Termodinâmica" onclick="openModal('NHT3049-15')"><div class="disc-code">NHT3049-15</div><div class="disc-name">Princípios de Termodinâmica</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP001-23" data-tooltip="Física Experimental I" onclick="openModal('NHBP001-23')"><div class="disc-code">NHBP001-23</div><div class="disc-name">Física Experimental I</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-hum" data-code="HUM-BCT" data-tooltip="Humanidades 2" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 2</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q6</strong>15 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 3</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('MCTB010-13')"><div class="disc-code">MCTB010-13</div><div class="disc-name">Cálculo Vetorial e Tensorial</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3068-15')"><div class="disc-code">NHT3068-15</div><div class="disc-name">Mecânica Clássica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP002-23')"><div class="disc-code">NHBP002-23</div><div class="disc-name">Física Experimental II</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-hum" data-code="HUM-BCT" data-tooltip="Humanidades 3" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 3</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-obrig" data-code="MCTB010-13" data-tooltip="Cálculo Vetorial e Tensorial" onclick="openModal('MCTB010-13')"><div class="disc-code">MCTB010-13</div><div class="disc-name">Cálculo Vetorial e Tensorial</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3068-15" data-tooltip="Mecânica Clássica I" onclick="openModal('NHT3068-15')"><div class="disc-code">NHT3068-15</div><div class="disc-name">Mecânica Clássica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP002-23" data-tooltip="Física Experimental II" onclick="openModal('NHBP002-23')"><div class="disc-code">NHBP002-23</div><div class="disc-name">Física Experimental II</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q7</strong>16 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-obrig" onclick="openModal('NHT3066-15')"><div class="disc-code">NHT3066-15</div><div class="disc-name">Variáveis Complexas e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3070-15')"><div class="disc-code">NHT3070-15</div><div class="disc-name">Eletromagnetismo I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP003-23')"><div class="disc-code">NHBP003-23</div><div class="disc-name">Física Experimental III</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3066-15" data-tooltip="Variáveis Complexas e Aplicações" onclick="openModal('NHT3066-15')"><div class="disc-code">NHT3066-15</div><div class="disc-name">Variáveis Complexas e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3070-15" data-tooltip="Eletromagnetismo I" onclick="openModal('NHT3070-15')"><div class="disc-code">NHT3070-15</div><div class="disc-name">Eletromagnetismo I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP003-23" data-tooltip="Física Experimental III" onclick="openModal('NHBP003-23')"><div class="disc-code">NHBP003-23</div><div class="disc-name">Física Experimental III</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q8</strong>17 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCL0308-15')"><div class="disc-code">BCL0308-15</div><div class="disc-name">Bioquímica: estrutura, propriedade e funções de</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3067-15')"><div class="disc-code">NHT3067-15</div><div class="disc-name">Análise de Fourier e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP007-23')"><div class="disc-code">NHBP007-23</div><div class="disc-name">Mecânica Quântica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCL0308-15" data-tooltip="Bioquímica: estrutura, propriedade e funções de" onclick="openModal('BCL0308-15')"><div class="disc-code">BCL0308-15</div><div class="disc-name">Bioquímica: estrutura, propriedade e funções de</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3067-15" data-tooltip="Análise de Fourier e Aplicações" onclick="openModal('NHT3067-15')"><div class="disc-code">NHT3067-15</div><div class="disc-name">Análise de Fourier e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP007-23" data-tooltip="Mecânica Quântica I" onclick="openModal('NHBP007-23')"><div class="disc-code">NHBP007-23</div><div class="disc-name">Mecânica Quântica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q9</strong>18 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCS0002-25')"><div class="disc-code">BCS0002-25</div><div class="disc-name">Projeto Dirigido</div><div class="disc-credits">4 cr. · 0T-2P-2E</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP008-23')"><div class="disc-code">NHBP008-23</div><div class="disc-name">Mecânica Quântica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP004-23')"><div class="disc-code">NHBP004-23</div><div class="disc-name">Física Experimental IV</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-bct" data-code="BCS0002-25" data-tooltip="Projeto Dirigido" onclick="openModal('BCS0002-25')"><div class="disc-code">BCS0002-25</div><div class="disc-name">Projeto Dirigido</div><div class="disc-credits">4 cr. · 0T-2P-2E</div></div>
+      <div class="disc cat-obrig" data-code="NHBP008-23" data-tooltip="Mecânica Quântica II" onclick="openModal('NHBP008-23')"><div class="disc-code">NHBP008-23</div><div class="disc-name">Mecânica Quântica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP004-23" data-tooltip="Física Experimental IV" onclick="openModal('NHBP004-23')"><div class="disc-code">NHBP004-23</div><div class="disc-name">Física Experimental IV</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
-  <div class="phase-divider"><span>&#9658; FASE FINAL &#8212; 10&#186; ao 12&#186; quadrimestre (escolha livre)</span></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
+  <div class="phase-divider"><span><i data-lucide="chevron-right"></i> FASE FINAL &#8212; 10&#186; ao 12&#186; quadrimestre (escolha livre)</span></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q10</strong>12 cr.</div>
     <div class="disciplines">
@@ -446,7 +273,7 @@ tr.ol-hidden{display:none}
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q11</strong>12 cr.</div>
     <div class="disciplines">
@@ -455,7 +282,7 @@ tr.ol-hidden{display:none}
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q12</strong>4 cr.</div>
     <div class="disciplines">
@@ -465,124 +292,78 @@ tr.ol-hidden{display:none}
 </div>
 
   <div class="roadmap" id="roadmap-pesq">
-  <div class="phase-divider"><span>&#9658; FASE BC&amp;T &#8212; 1&#186; ao 4&#186; (id&#234;ntica ao perfil interdisciplinar)</span></div>
-  <div class="phase-divider"><span>&#9658; FASE BC&amp;T &#8212; 1&#186; ao 4&#186; quadrimestre</span></div>
-  <div class="quad-row">
-    <div class="quad-label"><strong>Q1</strong>18 cr.</div>
-    <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCS0001-25')"><div class="disc-code">BCS0001-25</div><div class="disc-name">Base Experimental das Ciências Naturais</div><div class="disc-credits">6 cr. · 0T-3P-3E</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIK0102-15')"><div class="disc-code">BIK0102-15</div><div class="disc-name">Estrutura da Matéria</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIS0003-15')"><div class="disc-code">BIS0003-15</div><div class="disc-name">Bases Matemáticas</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIL0304-15')"><div class="disc-code">BIL0304-15</div><div class="disc-name">Evolução e Diversificação da Vida na Terra</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIS0005-15')"><div class="disc-code">BIS0005-15</div><div class="disc-name">Bases Computacionais da Ciência</div><div class="disc-credits">2 cr. · 0T-2P</div></div>
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 1</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-    </div>
-  </div>
-  <div class="quad-arrow"></div>
-  <div class="quad-row">
-    <div class="quad-label"><strong>Q2</strong>18 cr.</div>
-    <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0504-15')"><div class="disc-code">BCM0504-15</div><div class="disc-name">Natureza da Informação</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0204-15')"><div class="disc-code">BCJ0204-15</div><div class="disc-name">Fenômenos Mecânicos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0402-15')"><div class="disc-code">BCN0402-15</div><div class="disc-name">Funções de Uma Variável</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0404-15')"><div class="disc-code">BCN0404-15</div><div class="disc-name">Geometria Analítica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCL0306-15')"><div class="disc-code">BCL0306-15</div><div class="disc-name">Biodiversidade: Interações entre organismos e</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-    </div>
-  </div>
-  <div class="quad-arrow"></div>
-  <div class="quad-row">
-    <div class="quad-label"><strong>Q3</strong>17 cr.</div>
-    <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0505-22')"><div class="disc-code">BCM0505-22</div><div class="disc-name">Processamento da Informação</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0205-15')"><div class="disc-code">BCJ0205-15</div><div class="disc-name">Fenômenos Térmicos</div><div class="disc-credits">4 cr. · 3T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0407-15')"><div class="disc-code">BCN0407-15</div><div class="disc-name">Funções de Várias Variáveis</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCL0307-15')"><div class="disc-code">BCL0307-15</div><div class="disc-name">Transformações Químicas</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
-    </div>
-  </div>
-  <div class="quad-arrow"></div>
-  <div class="quad-row">
-    <div class="quad-label"><strong>Q4</strong>19 cr.</div>
-    <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCM0506-15')"><div class="disc-code">BCM0506-15</div><div class="disc-name">Comunicação e Redes</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCJ0203-15')"><div class="disc-code">BCJ0203-15</div><div class="disc-name">Fenômenos Eletromagnéticos</div><div class="disc-credits">5 cr. · 4T-1P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BCN0405-15')"><div class="disc-code">BCN0405-15</div><div class="disc-name">Introdução às Equações Diferenciais Ordinárias</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-bct" onclick="openModal('BIN0406-15')"><div class="disc-code">BIN0406-15</div><div class="disc-name">Introdução à Probabilidade e à Estatística</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP010-23')"><div class="disc-code">NHBP010-23</div><div class="disc-name">Óptica e Relatividade</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-    </div>
-  </div>
-  <div class="quad-arrow"></div>
-  <div class="phase-divider"><span>&#9658; FASE F&#205;SICA PESQUISADOR &#8212; 5&#186; ao 9&#186;</span></div>
+  <div class="phase-divider"><span><i data-lucide="chevron-right"></i> FASE F&#205;SICA PESQUISADOR &#8212; 5&#186; ao 9&#186;</span></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q5</strong>20 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCK0103-15')"><div class="disc-code">BCK0103-15</div><div class="disc-name">Física Quântica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('MCTB001-17')"><div class="disc-code">MCTB001-17</div><div class="disc-name">Álgebra Linear</div><div class="disc-credits">6 cr. · 6T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3049-15')"><div class="disc-code">NHT3049-15</div><div class="disc-name">Princípios de Termodinâmica</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP001-23')"><div class="disc-code">NHBP001-23</div><div class="disc-name">Física Experimental I</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 2</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCK0103-15" data-tooltip="Física Quântica" onclick="openModal('BCK0103-15')"><div class="disc-code">BCK0103-15</div><div class="disc-name">Física Quântica</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-obrig" data-code="MCTB001-17" data-tooltip="Álgebra Linear" onclick="openModal('MCTB001-17')"><div class="disc-code">MCTB001-17</div><div class="disc-name">Álgebra Linear</div><div class="disc-credits">6 cr. · 6T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3049-15" data-tooltip="Princípios de Termodinâmica" onclick="openModal('NHT3049-15')"><div class="disc-code">NHT3049-15</div><div class="disc-name">Princípios de Termodinâmica</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP001-23" data-tooltip="Física Experimental I" onclick="openModal('NHBP001-23')"><div class="disc-code">NHBP001-23</div><div class="disc-name">Física Experimental I</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-hum" data-code="HUM-BCT" data-tooltip="Humanidades 2" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 2</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q6</strong>15 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-hum" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 3</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('MCTB010-13')"><div class="disc-code">MCTB010-13</div><div class="disc-name">Cálculo Vetorial e Tensorial</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3068-15')"><div class="disc-code">NHT3068-15</div><div class="disc-name">Mecânica Clássica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP002-23')"><div class="disc-code">NHBP002-23</div><div class="disc-name">Física Experimental II</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-hum" data-code="HUM-BCT" data-tooltip="Humanidades 3" onclick="openModal('HUM-BCT')"><div class="disc-code">Humanidades</div><div class="disc-name">Humanidades 3</div><div class="disc-credits">3 cr. · 3T-0P</div></div>
+      <div class="disc cat-obrig" data-code="MCTB010-13" data-tooltip="Cálculo Vetorial e Tensorial" onclick="openModal('MCTB010-13')"><div class="disc-code">MCTB010-13</div><div class="disc-name">Cálculo Vetorial e Tensorial</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3068-15" data-tooltip="Mecânica Clássica I" onclick="openModal('NHT3068-15')"><div class="disc-code">NHT3068-15</div><div class="disc-name">Mecânica Clássica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP002-23" data-tooltip="Física Experimental II" onclick="openModal('NHBP002-23')"><div class="disc-code">NHBP002-23</div><div class="disc-name">Física Experimental II</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q7</strong>16 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-obrig" onclick="openModal('NHT3066-15')"><div class="disc-code">NHT3066-15</div><div class="disc-name">Variáveis Complexas e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3070-15')"><div class="disc-code">NHT3070-15</div><div class="disc-name">Eletromagnetismo I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP003-23')"><div class="disc-code">NHBP003-23</div><div class="disc-name">Física Experimental III</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHT3069-15')"><div class="disc-code">NHT3069-15</div><div class="disc-name">Mecânica Clássica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3066-15" data-tooltip="Variáveis Complexas e Aplicações" onclick="openModal('NHT3066-15')"><div class="disc-code">NHT3066-15</div><div class="disc-name">Variáveis Complexas e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3070-15" data-tooltip="Eletromagnetismo I" onclick="openModal('NHT3070-15')"><div class="disc-code">NHT3070-15</div><div class="disc-name">Eletromagnetismo I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP003-23" data-tooltip="Física Experimental III" onclick="openModal('NHBP003-23')"><div class="disc-code">NHBP003-23</div><div class="disc-name">Física Experimental III</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-pesq" data-code="NHT3069-15" data-tooltip="Mecânica Clássica II" onclick="openModal('NHT3069-15')"><div class="disc-code">NHT3069-15</div><div class="disc-name">Mecânica Clássica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q8</strong>17 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCL0308-15')"><div class="disc-code">BCL0308-15</div><div class="disc-name">Bioquímica: estrutura, propriedade e funções de</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHT3067-15')"><div class="disc-code">NHT3067-15</div><div class="disc-name">Análise de Fourier e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP007-23')"><div class="disc-code">NHBP007-23</div><div class="disc-name">Mecânica Quântica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHT3071-15')"><div class="disc-code">NHT3071-15</div><div class="disc-name">Eletromagnetismo II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCL0308-15" data-tooltip="Bioquímica: estrutura, propriedade e funções de" onclick="openModal('BCL0308-15')"><div class="disc-code">BCL0308-15</div><div class="disc-name">Bioquímica: estrutura, propriedade e funções de</div><div class="disc-credits">5 cr. · 3T-2P</div></div>
+      <div class="disc cat-obrig" data-code="NHT3067-15" data-tooltip="Análise de Fourier e Aplicações" onclick="openModal('NHT3067-15')"><div class="disc-code">NHT3067-15</div><div class="disc-name">Análise de Fourier e Aplicações</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP007-23" data-tooltip="Mecânica Quântica I" onclick="openModal('NHBP007-23')"><div class="disc-code">NHBP007-23</div><div class="disc-name">Mecânica Quântica I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHT3071-15" data-tooltip="Eletromagnetismo II" onclick="openModal('NHT3071-15')"><div class="disc-code">NHT3071-15</div><div class="disc-name">Eletromagnetismo II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q9</strong>18 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-bct" onclick="openModal('BCS0002-25')"><div class="disc-code">BCS0002-25</div><div class="disc-name">Projeto Dirigido</div><div class="disc-credits">4 cr. · 0T-2P-2E</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP008-23')"><div class="disc-code">NHBP008-23</div><div class="disc-name">Mecânica Quântica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-obrig" onclick="openModal('NHBP004-23')"><div class="disc-code">NHBP004-23</div><div class="disc-name">Física Experimental IV</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHZ3075-15')"><div class="disc-code">NHZ3075-15</div><div class="disc-name">Mecânica Clássica III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHZ3076-15')"><div class="disc-code">NHZ3076-15</div><div class="disc-name">Eletromagnetismo III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-bct" data-code="BCS0002-25" data-tooltip="Projeto Dirigido" onclick="openModal('BCS0002-25')"><div class="disc-code">BCS0002-25</div><div class="disc-name">Projeto Dirigido</div><div class="disc-credits">4 cr. · 0T-2P-2E</div></div>
+      <div class="disc cat-obrig" data-code="NHBP008-23" data-tooltip="Mecânica Quântica II" onclick="openModal('NHBP008-23')"><div class="disc-code">NHBP008-23</div><div class="disc-name">Mecânica Quântica II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-obrig" data-code="NHBP004-23" data-tooltip="Física Experimental IV" onclick="openModal('NHBP004-23')"><div class="disc-code">NHBP004-23</div><div class="disc-name">Física Experimental IV</div><div class="disc-credits">4 cr. · 0T-4P</div></div>
+      <div class="disc cat-pesq" data-code="NHZ3075-15" data-tooltip="Mecânica Clássica III" onclick="openModal('NHZ3075-15')"><div class="disc-code">NHZ3075-15</div><div class="disc-name">Mecânica Clássica III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHZ3076-15" data-tooltip="Eletromagnetismo III" onclick="openModal('NHZ3076-15')"><div class="disc-code">NHZ3076-15</div><div class="disc-name">Eletromagnetismo III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
-  <div class="phase-divider"><span>&#9658; FASE FINAL PESQUISADOR &#8212; 10&#186; ao 12&#186;</span></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
+  <div class="phase-divider"><span><i data-lucide="chevron-right"></i> FASE FINAL PESQUISADOR &#8212; 10&#186; ao 12&#186;</span></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q10</strong>12 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-pesq" onclick="openModal('NHBP005-23')"><div class="disc-code">NHBP005-23</div><div class="disc-name">Mecânica Estatística I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHZ3077-15')"><div class="disc-code">NHZ3077-15</div><div class="disc-name">Mecânica Quântica III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHBP005-23" data-tooltip="Mecânica Estatística I" onclick="openModal('NHBP005-23')"><div class="disc-code">NHBP005-23</div><div class="disc-name">Mecânica Estatística I</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHZ3077-15" data-tooltip="Mecânica Quântica III" onclick="openModal('NHZ3077-15')"><div class="disc-code">NHZ3077-15</div><div class="disc-name">Mecânica Quântica III</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q11</strong>12 cr.</div>
     <div class="disciplines">
-      <div class="disc cat-pesq" onclick="openModal('NHBP006-23')"><div class="disc-code">NHBP006-23</div><div class="disc-name">Mecânica Estatística II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
-      <div class="disc cat-pesq" onclick="openModal('NHBP009-23')"><div class="disc-code">NHBP009-23</div><div class="disc-name">Mecânica Quântica IV</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHBP006-23" data-tooltip="Mecânica Estatística II" onclick="openModal('NHBP006-23')"><div class="disc-code">NHBP006-23</div><div class="disc-name">Mecânica Estatística II</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
+      <div class="disc cat-pesq" data-code="NHBP009-23" data-tooltip="Mecânica Quântica IV" onclick="openModal('NHBP009-23')"><div class="disc-code">NHBP009-23</div><div class="disc-name">Mecânica Quântica IV</div><div class="disc-credits">4 cr. · 4T-0P</div></div>
       <div class="disc cat-opt" style="cursor:default;opacity:.45"><div class="disc-code">OL / LIVRE</div><div class="disc-name">Opção Limitada ou Livre</div><div class="disc-credits">4 cr.</div></div>
     </div>
   </div>
-  <div class="quad-arrow"></div>
+  <div class="quad-arrow"><i data-lucide="arrow-down"></i></div>
   <div class="quad-row">
     <div class="quad-label"><strong>Q12</strong>4 cr.</div>
     <div class="disciplines">
@@ -611,6 +392,7 @@ tr.ol-hidden{display:none}
       <span class="ol-count" id="ol-count">95 disciplinas</span>
     </div>
     <div class="ol-cards" id="ol-cards"></div>
+    <p id="ol-empty" class="ol-empty">Nenhuma disciplina encontrada.</p>
     <p class="ol-note">ℹ Qualquer disciplina fora da grade obrigatória pode ser cursada como opção livre. As listadas acima são as opções <em>limitadas</em> homologadas para o curso.</p>
   </div>
 </div>
@@ -621,7 +403,7 @@ tr.ol-hidden{display:none}
   <div class="modal">
     <div class="modal-head">
       <div class="mstripe" id="mstripe"></div>
-      <button class="mclose" onclick="closeModal()">&#x2715;</button>
+      <button class="mclose" onclick="closeModal()"><i data-lucide="x"></i></button>
       <div class="mbadge"><span id="mcode"></span><span class="mpill" id="mpill"></span></div>
       <div class="mtitle" id="mtitle"></div>
       <div class="mchips" id="mchips"></div>
@@ -633,417 +415,17 @@ tr.ol-hidden{display:none}
       <div class="msec"><h3>Bibliografia B&#225;sica</h3><ul class="blist" id="mbiblio"></ul></div>
     </div>
     <div class="mactions">
-      <a class="btn btn-next" id="mbtn-next" href="#" target="_blank">&#128202; Ver no NEXT</a>
+      <a class="btn btn-next" id="mbtn-next" href="#" target="_blank"><i data-lucide="external-link"></i> Ver no NEXT</a>
+      <button class="btn btn-done" id="mbtn-done" onclick="modalToggleDone()"><i data-lucide="check"></i> Marcar como cursada</button>
     </div>
   </div>
+  <div class="overlay-hint">Pressione <kbd>ESC</kbd> para fechar</div>
 </div>
-<script>
-var DB = {"BCS0001-25":{"nome":"Base Experimental das Ciências Naturais","creditos":"6 cr.","horas":"72h","regime":"0T-3P-3E","categoria":"BC&T","cat_css":"bct","ementa":"Experimentos selecionados que abrangem áreas diversas, como física, química e biologia. Desenvolvimento de um projeto final, de caráter científico, cujo tema é escolhido pelos alunos. O método científico. Escrita cientifica. Apresentação de trabalho em simpósio.","objetivo":"Por meio da prática em laboratório, familiarizar o aluno com o método científico e desenvolver práticas experimentais interdisciplinares.","rec":"Não há","biblio":["LAKATOS, E.M.; MARCONI, M. A. Metodologia Cientifica. 5.ed. São Paulo: Atlas, 2007. 312 p.","ROESKY, H. W.; MOCKEL, K. Chemical curiosities: spectacular experiments and inspired quotes. New York : VCH, 1997. 339 p. 189","TEODOROV, Elizabeth; SCHOENMAKER, Jeroen. Base Experimental das Ciências Naturais. [S. l.]:","UFABC, [20--?]. Disponível em: https://editora.ufabc.edu.br/downloads?task=download.send&id=7&catid=5&m=0. Acesso em: 5 maio 2025."],"next":"BCS0001","ementa_file":"BCS0001_25"},"BIS0005-15":{"nome":"Bases Computacionais da Ciência","creditos":"2 cr.","horas":"24h","regime":"0T-2P","categoria":"BC&T","cat_css":"bct","ementa":"Fundamentos da computação e a sua relação com a ciência e a matemática, com exemplos práticos. Conceitos básicos de lógica de programação e base de dados. Modelagem e simulações por computador.","objetivo":"Compreender os conceitos básicos e fundamentais da computação, empregar a computação para a produção de conhecimento científico e interdisciplinar, familiarizar com o uso de diferentes tipos de ferramentas (softwares) computacionais, entender algoritmos e lógica de programação e entender sobre as etapas de simulação de sistemas.","rec":"Não há","biblio":["MARIETTO, M.G.; MINAMI,M.; WESTERA, P.W. Bases Computacionais da Ciência. Universidade Federal do ABC, 2013.","NEVES, Rogério; ZAMPIROLLI, Francisco. Processando a Informação: um livro prático de programação independente de linguagem. 1. ed. Santo André: UFABC, 2017.","VANDERPLAS, J. Python Data Science Handbook: Essential Tools for Working with Data. O'REILLY Media, Inc., 2016.Disponibilizado legalmente em:https://jakevdp.github.io/PythonDataScienceHandbook/"],"next":"BIS0005","ementa_file":"BIS0005_15"},"BIS0003-15":{"nome":"Bases Matemáticas","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Elementos de Linguagem e Lógica Matemática: proposições, conectivos e quantificadores, condições necessária e suficiente. Elementos da Teoria Ingênua de Conjuntos: Conjuntos, Subconjuntos, Operações com Conjuntos: União e Intersecção. Conjuntos Numéricos: Números naturais. Indução. Números Reais. Equações e Inequações. Funções: definição e propriedades. Funções Injetoras e Sobrejetoras. Operação com Funções. Função Composta e Inversa. Funções Reais: função escada, função módulo, funções lineares, funções polinomiais, funções racionais, funções trigonométricas, funções trigonométricas inversas, funções exponenciais e funções logarítmicas. Gráficos de funções. Transformações do gráfico de uma função: translação e dilatação. Limite e Continuidade: conceito de limite de função; propriedades dos limites; Teorema do Confronto, limites laterais; limites infinitos; Continuidade; Teorema do Valor Intermediário.","objetivo":"Revisar conteúdos elementares da matemática do ensino médio, com ênfase nos conceitos relativos à função real, porém sobre um ponto de vista típico do ensino superior, desenvolvendo a capacidade de compreensão e uso da linguagem matemática, do raciocínio lógico, diminuindo as disparidades de formação dos ingressantes no BC&T e concomitantemente ressaltando a estrutura conceitual do conhecimento matemático. Finalmente, a disciplina visa também introduzir conceitos fundamentais do cálculo: limite e de continuidade para funções reais de uma variável.","rec":"Não há","biblio":["BOULOS P. Pré calculo, São Paulo, Makron 2006.","LIMA, E.; CARVALHO, P. ; WAGNER, E.; MORGADO, A. A Matemática do Ensino Médio. v. 1. Coleção do Professor de Matemática, Sociedade Brasileira de Matemática, 2003.","SCHEINERMAN, E.; Matemática discreta: uma introdução. Revisão de Flávio Soares Corrêa da Silva. São Paulo, SP: Thomson Learning, 2011.","STEWART, J. Cálculo, vol. I, São Paulo, SP: Cengage Learning, c2017."],"next":"BIS0003","ementa_file":"BIS0003_15"},"BIK0102-15":{"nome":"Estrutura da Matéria","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"A disciplina trata da contextualização atômica da Estrutura da Matéria. Por ser uma das disciplinas introdutórias ao Bacharelado Interdisciplinar, o formalismo matemático dos tópicos abordados não é aprofundado, dando ênfase à interpretação qualitativa das leis que regem o comportamento da matéria. Apresenta-se ao aluno uma percepção do macro a partir do micro por meio do estudo dos fenômenos físicos e químicos da matéria. Os principais tópicos abordados são: Do micro ao macro. Bases da teoria atômica. Propriedades dos gases. Natureza elétrica da matéria. Contexto do nascimento do átomo de Bohr (início da Teoria Quântica). Introdução à Mecânica Quântica. Átomos com muitos elétrons e Tabela Periódica. Ligação química. Interações Intermoleculares e Materiais.","objetivo":"Relacionar propriedades macroscópicas da matéria com sua estrutura atômica e molecular.","rec":"Não há","biblio":["ATKINS,P.W.; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 3. ed. Porto Alegre: Bookman, 2006. 965p.","BROWN, Theodore l. et al. Quimica: a ciência central. 9. ed. São Paulo: Pearson Prentice Hall, 2005. 972 p.","MAHAN, Bruce M.; MYERS, Rollie J. Química: um Curso Universitário. 4. ed. São Paulo: Edgard Blücher, 1995. 582p. 2."],"next":"BIK0102","ementa_file":"BIK0102_15"},"BIL0304-15":{"nome":"Evolução e Diversificação da Vida na Terra","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Pensamento científico, conceito de vida, desenvolvimento do pensamento evolutivo, teoria sintética da evolução, história da classificação dos organismos, história da diversificação da vida na Terra, evolução humana, desenvolvimento tecnológico, organismos unicelulares e acelulares, árvore da vida, macromoléculas, evolução química. Diferentes níveis de organização dos seres vivos e a sua relação com o processo evolutivo. Mecanismos de diversificação da vida relacionados à estrutura e atividade de biomoléculas e de outros níveis de organização. A evolução como produtora de padrões e processos biológicos. Organização taxonômica dos seres vivos.","objetivo":"Introduzir e aprofundar o conceito de evolução como um processo que envolve elo e transformação dos seres vivos através de mecanismos biológicos. Apresentar a proximidade de tais conceitos com a vida cotidiana e seus impactos sociais e tecnológicos.","rec":"Não há","biblio":["MEYER, D., EL-HANI, C. N. Evolução: o sentido da biologia. São Paulo: UNESP, 2005. 132 p. (Paradidáticos ; Série Evolução).","RIDLEY, M. Evolução. 3 ed. Porto Alegre: Artmed, 2006. 752 p.","SADAVA, David; HELLER, , Craig; PURVES, William; HILLIS, David. Vida: A Ciência da Biologia - volume 1: Célula e hereditariedade. 8. ed. Porto Alegre: Artmed, 2009.","SADAVA, David; HELLER, , Craig; PURVES, William; HILLIS, David. Vida: A Ciência da Biologia - volume 2: Evolução, diversidade e ecologia. 8. ed. Porto Alegre: Artmed, 2009."],"next":"BIL0304","ementa_file":"BIL0304_15"},"BCL0306-15":{"nome":"Biodiversidade: Interações entre organismos e","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Meio físico e biomas. Energia e ciclos biogeoquímicos. Adaptação em ambientes variantes. Ciclos de vida, sexo e evolução. Comportamento social. Estrutura de populações. Modelos de crescimento e dinâmica populacional. Predação, competição e modelos matemáticos. Coevolução e mutualismo. Sucessão ecológica. Biodiversidade, conservação e sustentabilidade.","objetivo":"O objetivo desta disciplina é a compreensão do planeta Terra como um sistema de componentes que interagem e que a ecologia estuda estas interações e como elas influenciam e são influenciadas pelos componentes vivos e não-vivos do planeta. O curso apresentará a Ecologia sob o ponto de vista de diferentes níveis de organização, a saber: organismo, população, comunidade, ecossistema e biosfera. Os alunos deverão compreender minimamente a organização e funcionamento da vida e suas interações com o meio físico e outros organismos, além de desenvolver o pensamento crítico sobre conceitos ecológicos.","rec":"Não há","biblio":["BEGON, Michael et al. Ecologia: de indivíduos a ecossistemas. 4. ed. Porto Alegre: Artmed,2007. 752 p.","ODUM, Eugene P.; BARRETT, Gary W. Fundamentos de ecologia. São Paulo: Cengage Learnin.2008. 612 p.","RELYEA, R.; RICKLEFS, R. A economia da natureza. 6 ed. Rio de Janeiro: Guanabara Koogan, 2010. 656 p."],"next":"BCL0306","ementa_file":"BCL0306_15"},"BCM0504-15":{"nome":"Natureza da Informação","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Dados, informações e conhecimento. Teoria da Informação. Entropia. Codificação e teoria da codificação. Álgebra booleana. Representação analógica e digital, conversão A/D e D/A. Noções de semiótica. Introdução às ciências cognitivas e ao cérebro. Informações no DNA.","objetivo":"Apresentar os fundamentos sobre a origem e a natureza da Informação, e sobre como ela é representada e armazenada.","rec":"Bases Computacionais da Ciência","biblio":["COELHO NETTO, J. T. Semiótica, informação e comunicação. 7. ed. São Paulo, SP: Perspectiva, 2007. 217 p.","FLOYD, T.L. Sistemas digitais: fundamentos e aplicações. 9. ed. Porto Alegre, RS: Bookman, 2007. 888 p.","SEIFE, C. Decoding the universe. New York, USA: Penguin, 2006. 296 p."],"next":"BCM0504","ementa_file":"BCM0504_15"},"BCJ0204-15":{"nome":"Fenômenos Mecânicos","creditos":"5 cr.","horas":"60h","regime":"4T-1P","categoria":"BC&T","cat_css":"bct","ementa":"Vetores; cinemática; Leis de Newton; aplicações das Leis de Newton; trabalho; teorema do trabalho e da energia cinética; forças conservativas; energia potencial; conservação da energia; diagramas de energia; momento linear; conservação do momento linear; colisões; sistema de muitas partículas e centro de massa; cinemática rotacional; energia de rotação; torque; momento angular; conservação do momento angular; equilíbrio.","objetivo":"Inicialmente, apresentar os fundamentos da mecânica clássica com uma abordagem matemática que abrange os conceitos de limite, derivadas e integrais; posteriormente revisar tais conceitos, evidenciando suas aplicações na mecânica clássica, de forma a exercitar o raciocínio lógico-dedutivo do aluno, fazendo com que ele se familiarize com o método científico.","rec":"Geometria Analitica; Funções de Uma Variável; Bases Matemáticas","biblio":["HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física: mecânica. 9. ed. Rio de Janeiro: LTC, 2012. v. 1, 356 p.","SERWAY, Raymond A.; JEWETT, John W. Princípios de física: mecânica clasisica. São Paulo: Thomson Pioneira, 2004. v. 1, 403 p.","TIPLER, Paul Allen; MOSCA, Gene. Física para cientistas e engenheiros: mecânica, oscilações e ondas termodinâmica. 5 ed. Rio de Janeiro: LTC, 2006. v.1, 793 p.","YOUNG, Hugh D; FREEDMAN, Roger A. Sears e Zemansky Física III, 10. ed. São Paulo: Pearson Addison Wesley, 2003."],"next":"BCJ0204","ementa_file":"BCJ0204_15"},"BCN0402-15":{"nome":"Funções de Uma Variável","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Derivadas. Interpretação Geométrica e Taxa de Variação. Regras de derivação. Derivadas de funções elementares. Derivadas de ordem superior. Diferencial da função de uma variável. Aplicações de derivadas.Fórmula de Taylor. Máximos e mínimos, absolutos e relativos. Análise do comportamento de funções através de derivadas. Regra de L'Hôpital. Crescimento, decrescimento e concavidade. Construções de gráficos. Integral definida. Interpretação geométrica. Propriedades. Antiderivada e Integral indefinida.Teorema fundamental do cálculo. Aplicações da integral definida. Técnicas de Primitivação: técnicas elementares, mudança de variáveis, integração por partes, integração de funções racionais por frações parciais e Integrais trigonométricas. Aplicações ao cálculo de áreas e volumes.","objetivo":"Sistematizar a noção de função de uma variável real e introduzir os principais conceitos do cálculo diferencial e integral, i.e., derivadas e integrais de funções de uma variável. E utilizar esses conceitos na modelagem e na resolução de problemas em diversas áreas do conhecimento.","rec":"Bases Matemáticas","biblio":["ANTON, H. Cálculo: um novo horizonte. v. I,Porto Alegre, RS : Bookman, 2000.","GUIDORIZZI, H. L. Um curso de cálculo. v. I, Rio de Janeiro, RJ : LTC, 2018.","STEWART, J. Cálculo. v. I, São Paulo, SP : Cengage Learning, c2017."],"next":"BCN0402","ementa_file":"BCN0402_15"},"BCN0404-15":{"nome":"Geometria Analítica","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Vetores: Operações Vetoriais, Combinação Linear, Dependência e Independência Linear; Bases; Sistemas de Coordenadas; Produto Interno e Vetorial; Produto Misto. Retas e Planos; Posições Relativas entre Retas e Planos. Distâncias e ângulos. Elipse: Equação e gráfico; Parábola: Equação e gráfico; Hipérbole: Equação e gráfico. Equação Geral do segundo Grau.","objetivo":"Introduzir o conceito de vetor e a estrutura algébrica dos espaços euclidianos capacitando os alunos a resolverem problemas geométricos através de seu correspondente algébrico e vice-versa.","rec":"Bases Matemáticas","biblio":["CAMARGO, I.; BOULOS, P. Geometria Analítica: Um tratamento vetorial. São Paulo, SP: Pearson Education do Brasil, 2005.","MELLO, D.; WATANABE,R. Vetores e uma iniciação à Geometria Analítica. Livraria da Física, 2011.","LIMA, E. Geometria Analítica e Álgebra Linear. Publicação Impa, 2008."],"next":"BCN0404","ementa_file":"BCN0404_15"},"BCM0505-22":{"nome":"Processamento da Informação","creditos":"4 cr.","horas":"48h","regime":"0T-4P","categoria":"BC&T","cat_css":"bct","ementa":"Introdução a algoritmos. Variáveis e tipos de dados. Operadores aritméticos, lógicos e precedência. Métodos/Funções e parâmetros. Estruturas de seleção. Estruturas de repetição. Vetores. Matrizes. Entrada e saída de dados. Depuração. Melhores práticas de programação.","objetivo":"Apresentar os fundamentos sobre manipulação e tratamento da Informação, principalmente por meio da explicação e experimentação dos conceitos e do uso prático da lógica de programação.","rec":"Bases Computacionais da Ciência","biblio":["FORBELLONE, André Luiz Villar; EBERSPACHER, Henri Frederico. Lógica de programação: a construção de algoritmos e estruturas de dados. 3. ed. São Paulo: Prentice Hall, 2005. 218 p.","NEVES, Rogério; ZAMPIROLLI, Francisco. Processando a Informação: um livro prático de programação independente de linguagem. 1. ed. Santo André: UFABC, 2017. 192 p.","SEBESTA, Robert W. Conceitos de linguagens de programação. 9. ed. Porto Alegre: Bookman, 2011. 638 p."],"next":"BCM0505","ementa_file":"BCM0505_22"},"BCJ0205-15":{"nome":"Fenômenos Térmicos","creditos":"4 cr.","horas":"48h","regime":"3T-1P","categoria":"BC&T","cat_css":"bct","ementa":"Temperatura, calor e primeira lei da Termodinâmica; Teoria cinética dos gases; Máquinas Térmicas; Entropia e segunda lei da Termodinâmica.","objetivo":"Rever conceitos de física térmica apresentados no ensino médio de maneira mais aprofundada e sistemática. Apresentar as leis da termodinâmica, a teoria cinética dos gases e aplicações destes fenômenos em máquinas térmicas. Apresentar uma introdução às práticas experimentais da física envolvendo e exemplificando os conceitos.","rec":"Estrutura da Matéria; Fenômenos Mecânicos; Funções de uma Variável","biblio":["HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física: gravitação, ondas e termodinâmica. 6. ed. Rio de Janeiro: LTC, 2002. v.2, 228p.","SERWAY, Raymond A; JEWETT, John W. Princípios de Física: movimento ondulatório e termodinâmica. 3ed. São Paulo: Cengage Learning, 2004.v.2,669p.","TIPLER, Paul Allen; MOSCA, Gene. Física para cientistas e engenheiros: oscilações, ondas e termodinâmica. 5. ed. Rio de Janeiro: LTC, 2006. v.2, 793p."],"next":"BCJ0205","ementa_file":"BCJ0205_15"},"BCN0407-15":{"nome":"Funções de Várias Variáveis","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Curvas. Parametrização de Curvas. Domínios, curvas de nível e esboço de gráficos. Limite e continuidade. Derivadas parciais. Diferenciabilidade. Derivada direcional. Regra da cadeia. Funções implícitas. Máximos e mínimos. Multiplicadores de Lagrange. Integrais duplas e triplas. Mudança de variáveis. Integração em coordenadas polares, cilíndricas e esféricas. Aplicações no cálculo de áreas e volumes.","objetivo":"Sistematizar a noção de função de várias variáveis reais e introduzir os principais conceitos do cálculo diferencial e integral para tais funções, i.e, limites, derivadas e integrais. Utilizar esses conceitos na modelagem e na resolução de problemas em diversas áreas do conhecimento.","rec":"Geometria Analitica; Funções de Uma Variável","biblio":["APOSTOL T. M. Cálculo II : cálculo com funções de várias variáveis e álgebra linear, com aplicações às equações diferenciais e às probabilidades. Waltham, USA : Reverté, c1996.","GUIDORIZZI, H. L. Um curso de cálculo. v. 2. LTC, 2001.","STEWART, J. Cálculo. v. 2. Thomson, 2009."],"next":"BCN0407","ementa_file":"BCN0407_15"},"BCL0307-15":{"nome":"Transformações Químicas","creditos":"5 cr.","horas":"60h","regime":"3T-2P","categoria":"BC&T","cat_css":"bct","ementa":"Definição de transformações químicas e sua relação com os seres vivos (e a diversificação das espécies), com o meio ambiente, com a indústria e com a sociedade. Ligações químicas e interações intermoleculares. Representação e classificação das transformações químicas. Entropia, entalpia, energia livre e espontaneidade das transformações. Balanço de massa e energia em transformações químicas. Cinética química, velocidade de reação, energia de ativação, catalisadores. Equilíbrio químico, equilíbrio ácido-base, soluções tampão, equilíbrios de solubilidade.","objetivo":"Reconhecer, interpretar e representar as transformações químicas com base em seus aspectos qualitativos, quantitativos e da relação com o tempo.","rec":"Estrutura da Matéria","biblio":["ATKINS, P.; JONES, L. Princípios de Química: Questionando a vida e o meio ambiente. 5 ed. Porto Alegre: Bookman, 2011.","BRADY, James E.; RUSSELL, Joel W.; HOLUM, John R. Química: a matéria e suas transformações. 5. ed. Rio de Janeiro, RJ: LTC, 2003. xvi, 406.","KOTZ, J.; TREICHEL, P.; WEAVER, G. Química Geral e Reações Químicas. v. 1 e 2, São Paulo: Cengage Learning, 2010."],"next":"BCL0307","ementa_file":"BCL0307_15"},"BCM0506-15":{"nome":"Comunicação e Redes","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Introdução aos conceitos de comunicação e redes. Introdução às Redes Complexas. Introdução à Teoria dos Grafos. Modelos de redes: modelo binomial (grafos aleatórios), redes de mundo pequeno, redes livres de escala. Propriedades estruturais das redes, topologias. Redes sociais, biológicas e tecnológicas. Introdução às redes de computadores e Internet. Modelos de Redes Sociais.","objetivo":"Apresentar os fundamentos dos processos de transmissão e distribuição da Informação e o seu impacto na sociedade.","rec":"Processamento da Informação","biblio":["BARABÁSI, Albert-László. Network Science. Cambridge University Press, 2016. 475 P. Digital. Disponível gratuitamente através da licença Creative Commons. <http://networksciencebook.com/>","CALDARELLI, Guido. Scale-free networks: complex webs in nature and technology. Oxford, UK: Oxford University Press, 2007. 309 p.","KUROSE, James F.; ROSS, Keith W. Redes de computadores e a internet. 5. ed. São Paulo: Addison Wesley, 2010. 614 p."],"next":"BCM0506","ementa_file":"BCM0506_15"},"BCJ0203-15":{"nome":"Fenômenos Eletromagnéticos","creditos":"5 cr.","horas":"60h","regime":"4T-1P","categoria":"BC&T","cat_css":"bct","ementa":"Carga elétrica; lei de Coulomb; campo elétrico; lei de Gauss para o campo elétrico; potencial elétrico; capacitância; corrente elétrica e resistência elétrica; circuitos elétricos; campo magnético; campo magnético devido à corrente elétrica (lei de Biot-Savart); lei de Ampere, lei de Gauss para o campo magnético; lei de Faraday (indução e indutância); corrente de deslocamento, Lei de Ampere-Maxwell e equações de Maxwell na forma integral; Introdução às Ondas Eletromagnéticas.","objetivo":"Compreender os conceitos da teoria Eletromagnética através das equações de Maxwell na sua forma integral.","rec":"Bases Matemáticas; Fenômenos Mecânicos ; Funções de Uma Variável ; Funções de Várias Variáveis; Geometria Analítica; Introdução às Equações Diferenciais Ordinárias","biblio":["HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física: eletromagnetismo. 6 ed. Rio de Janeiro: LTC, 2002. v.3, 228p.","SERWAY, Raymond A; JEWETT, John W. Princípios de Física: eletromagnetismo. 3ed. São Paulo: Cengage Learning, 2004.v.3,669p.","TIPLER, Paul Allen; MOSCA, Gene. Física para cientistas e engenheiros: eletromagnétismo. 5 ed. Rio de Janeiro: LTC, 2006. v.3, 793p.","YOUNG, Hugh D; FREEDMAN, Roger A. Sears e Zemansky Física III, 10. ed. São Paulo: Pearson Addison Wesley, 2003."],"next":"BCJ0203","ementa_file":"BCJ0203_15"},"BCN0405-15":{"nome":"Introdução às Equações Diferenciais Ordinárias","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Introdução às equações diferenciais: terminologia e alguns modelos matemáticos. Equações diferenciais de primeira ordem: Separação de variáveis. Equações Exatas. Substituições em Equações de 1ª Ordem. Equações Lineares. Equações Autônomas e Análise Qualitativa. Teorema de Existência Unicidade: Enunciado e Consequências. Aplicações Equações diferenciais lineares de ordem superior: Equações lineares homogêneas com coeficientes constantes. Método dos coeficientes indeterminados e de Variação de Parâmetros. Aplicação de equações diferenciais de segunda ordem: modelos mecânicos e elétricos. Resolução de sistemas de duas equações pela conversão a uma EDO de ordem superior.","objetivo":"Introduzir ao aluno o conceito de Equações Diferenciais Ordinárias, incluindo suas técnicas de solução, aplicações e modelos, bem como os conceitos matemáticos associados. Introduzir ao aluno técnicas de modelagem matemática através de equações diferenciais ordinárias em diversos contextos.","rec":"Funções de Várias Variáveis","biblio":["BOYCE, W.; DIPRIMA, R. Equações Diferenciais Elementares e Problemas de Valores de Contorno.","GUIDORIZZI, H. Um curso de cálculo. Rio de Janeiro, RJ: LTC, 2018. v. 4. ZILL D.; CULLEN M. Equações Diferencias. São Paulo, SP: Pearson Education do Brasil, 2001. v. 1 e 2"],"next":"BCN0405","ementa_file":"BCN0405_15"},"BIN0406-15":{"nome":"Introdução à Probabilidade e à Estatística","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Princípios básicos de análise combinatória. Definição de probabilidade. Probabilidade condicional e independência. Variáveis aleatórias. Funções distribuição de probabilidades discretas e contínuas. Principais distribuições: de Bernoulli, binomial, de Poisson, geométrica, uniforme, exponencial, normal. Variáveis Aleatórias Independentes. Valor médio e variâncias. Estatística descritiva: estimadores de posição e dispersão. Lei fraca dos Grandes números. Teorema Central do Limite. Intervalo de Confiança para a Média e para Proporções. Teste de Hipóteses para a Média.","objetivo":"Introduzir conceitos essenciais da teoria de probabilidade e da estatística como os conceitos de espaços de probabilidade, de variáveis aleatórias, função de distribuição, esperança e variância.","rec":"Funções de Uma Variável","biblio":["DANTAS, B. Probabilidade: um curso introdutório, São Paulo: EdUSP, 2008. 252 p. ISBN 9788531403996.","MEYER, P. Probabilidade: Aplicações à Estatística. Rio de Janeiro, RJ: LTC, 1983.","MONTGOMERY, D.C.; HINES, W.W.; GOLDSMAN, D.M.; BORROR, C.M. Probabilidade e Estatística na Engenharia. Rio de Janeiro: LTC, 2006.","ROSS, S. Probabilidade: Um Curso Moderno com Aplicações. Bookman, 2010."],"next":"BIN0406","ementa_file":"BIN0406_15"},"BCL0308-15":{"nome":"Bioquímica: estrutura, propriedade e funções de","creditos":"5 cr.","horas":"60h","regime":"3T-2P","categoria":"BC&T","cat_css":"bct","ementa":"Estudo da estrutura das biomoléculas correlacionada com suas diversas propriedades para entendimento de suas funções nos processos biológicos e possíveis aplicações nos diversos ramos do conhecimento científico e tecnológico.","objetivo":"Conhecer a estrutura das principais biomoléculas correlacionadas com suas propriedades e aplicações em diferentes áreas do conhecimento onde sejam pertinentes.","rec":"Estrutura da Matéria; Transformações Químicas","biblio":["BERG, J. M.; TYMOCZKO, J.L; STRYER, L. Bioquímica, 5 ed. Rio de Janeiro: Guanabara Koogan, 2004.","LEHNINGER, A.L.; NELSON, D.L.; COX, M.M. Princípios de bioquímica. 4 ed. São Paulo: Sarvier, 2006. 1202 p.","VOET, D.; VOET, J.G. Bioquímica. 3 ed. Porto Alegre: Artmed, 2006, 1596 p."],"next":"BCL0308","ementa_file":"BCL0308_15"},"BCS0002-25":{"nome":"Projeto Dirigido","creditos":"4 cr.","horas":"48h","regime":"0T-2P-2E","categoria":"BC&T","cat_css":"bct","ementa":"Prática da interdisciplinaridade por meio de atividades ligadas aos programas de Iniciação Científica (PDPD, PIC, PIBIC, PIBITI, JTC) ou grupos de extensão e competição. Desenvolvimento de projeto sob orientação docente, com elaboração de relatório e apresentação dos resultados.","objetivo":"Vivenciar a prática científica e tecnológica integrando os conhecimentos do BC&T por meio de projetos orientados, desenvolvendo autonomia, criatividade e comunicação científica.","rec":"Não há pré-requisito formal. Recomendado para os quadrimestres finais do BC&T.","biblio":[],"next":"BCS0002","ementa_file":"BCS0002_25"},"HUM-BCT":{"nome":"Humanidades (3 disciplinas obrigatórias)","creditos":"3 cr. cada","horas":"36h cada","regime":"3T-0P","categoria":"Humanidades","cat_css":"hum","ementa":"Três disciplinas obrigatórias de humanidades cursadas ao longo do BC&T: (1) Bases Epistemológicas da Ciência Moderna — natureza do conhecimento científico, Kuhn, Popper, Lakatos. (2) Ciência, Tecnologia e Sociedade — impactos socioambientais, ética na ciência. (3) Estrutura e Dinâmica Social — sociologia, classes sociais, democracia.","objetivo":"Desenvolver pensamento crítico sobre ciência, tecnologia e sociedade, preparando o cientista para atuação responsável e reflexiva.","rec":"Distribuídas nos quadrimestres 1, 5 e 6 (sugestão). Alocação inicial feita pela UFABC.","biblio":["CHALMERS, A. F. O que é Ciência Afinal? Brasiliense, 1993.","KUHN, T. S. A Estrutura das Revoluções Científicas. Perspectiva, 2013."],"next":"BIR0004","ementa_file":null},"NHBP010-23":{"nome":"Óptica e Relatividade","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Oscilações livres, oscilações forçadas. Propagação de ondas, polarização, interferência, difração. Óptica geométrica, óptica moderna e aplicações. A luz como onda eletromagnética. Princípio da relatividade, sistemas de referência inerciais e as transformações de Lorentz. Dilatação do tempo e contração do espaço. Paradoxos relativísticos. Diagramas de espaço- tempo. Massa-energia e leis de conservação. Aplicações tecnológicas: GPS.","objetivo":"Apresentar tópicos básicos de oscilações, ondas e óptica e sua aplicabilidade em diversos problemas físicos relevantes. Apresentar as motivações físicas para a Relatividade Restrita. Desenvolver uma nova compreensão sobre o significado de tempo e espaço na física. Desenvolver capacidade de abstração, transposição de conhecimentos, manipulação numérica e solução de problemas.","rec":"Fenômenos Mecânicos; Funções de Várias Variáveis; Geometria Analítica","biblio":["HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de física: 4 óptica e física moderna. 6. ed. Rio de Janeiro: LTC Ed, 2003. v. 4. 299 p.","SERWAY, Raymond A; JEWETT, John W. Princípios de física: v. IV óptica e física moderna. 3. ed. Sao Paulo: Thomson, 2007. v. 4. 1256 p.","TIPLER, Paul Allen; LLEWELLYN, Ralph A. Física moderna. Tradução de Ronaldo Sérgio de Biasi. 5. ed. Rio de Janeiro, RJ: LTC, c2008. xii, 478 p., il."],"next":"NHBP010","ementa_file":"NHBP010_23"},"BCK0103-15":{"nome":"Física Quântica","creditos":"3 cr.","horas":"36h","regime":"3T-0P","categoria":"BC&T","cat_css":"bct","ementa":"Bases experimentais da Mecânica Quântica. Quantização de Energia e Momento Angular. Modelo de Bohr e átomo de hidrogênio. Dualidade onda-partícula. Relação de incerteza de Heisenberg. Equação de Schrodinger: função de onda, soluções de potenciais unidimensionais simples. Tunelamento. Solução da equação de Schrodinger para o átomo de Hidrogênio. Números quânticos, níveis de energia, spin e princípio de exclusão de Pauli.","objetivo":"Apresentar os conceitos da teoria quântica, com a perspectiva de uma compreensão básica dos fenômenos que se originam na escala atômica, seus efeitos e aplicações tecnológicas.","rec":"Estrutura da Matéria; Fenômenos Mecânicos; Fenômenos Térmicos; Fenômenos Eletromagnéticos","biblio":["TIPLER, P. A., LLEWELLYN, R.A. Física Moderna, SP: LTC GEN (Grupo Editorial Nacional), 2010.","SERWAY, R. A., JEWETT JR, J. W. Jewett, Ótica e Física Moderna, Ed. Thomson.","YOUNG, H. D., FREEMAN, R. A., Sears e Zemansky Física IV: ótica e Física Moderna, Ed. Pearson."],"next":"BCK0103","ementa_file":"BCK0103_15"},"MCTB001-17":{"nome":"Álgebra Linear","creditos":"6 cr.","horas":"72h","regime":"6T-0P","categoria":"Física","cat_css":"obrig","ementa":"Espaços vetoriais. Subespaços vetoriais. Combinações lineares. Dependência e independência linear. Base de um espaço vetorial e mudança de base. Transformações lineares. Núcleo e imagem de uma transformação linear. Posto e nulidade de transformações lineares. Representação matricial de transformações. Sistemas de equações lineares. Representação de sistemas lineares por matrizes. Matrizes escalonadas. Sistemas homogêneos. Determinantes. Autovalores e autovetores. Polinômio característico. Base de autovetores. Diagonalização de operadores. Produtos internos e normas. Processo de ortogonalização de Gram–Schmidt.","objetivo":"Compreender as definições de espaço vetorial e transformação linear. Verificar a dependência e independência linear de conjuntos de vetores. Calcular determinantes, autovalores e autovetores. Associar transformações lineares a suas matrizes em diferentes bases. Aplicar os conceitos e métodos em diversos exemplos nas áreas da ciência e da tecnologia. Perceber e compreender as conexões e generalizações de conceitos geométricos e algébricos tratados no curso. Desenvolver a habilidade de abstração e de raciocínio rigoroso através de demonstrações simples. Compreender espaços vetoriais com produto interno e ser capaz de construir bases ortogonais.","rec":"Geometria Analítica","biblio":["ANTON, Howard; RORRES, Chris. Álgebra linear com aplicações. Tradução de Claus Ivo Doering. 10. ed. Porto Alegre, RS: Bookman, 2012. xv, 768 p., il.","APOSTOL, Tom Mike. Cálculo II: cálculo com funções de várias variáveis e álgebra linear, com aplicações às equações diferenciais e às probabilidades. Tradução de Joaquim Ferreira Marques. Waltham, USA: Reverté, c1996. xx, 752 p., il.","BOLDRINI, José Luiz; COSTA, Sueli I. Rodrigues; FIGUEIREDO, Vera Lúcia; WETZLER, Henry G. Álgebra linear. 3. ed. São Paulo, SP: Harper & Row do Brasil, 1980. 411 p., il."],"next":"MCTB001","ementa_file":"MCTB001_17"},"NHT3049-15":{"nome":"Princípios de Termodinâmica","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"As leis da Termodinâmica e os conceitos fundamentais. Formalismo matemático constitutivo da teoria Termodinâmica. Aplicações da Termodinâmica na análise de fenômenos relacionados à física e suas aplicações.","objetivo":"Ampliar, aprofundar e enriquecer o conhecimento dos estudantes acerca da Termodinâmica. Compreender as leis físicas que regem a transferência de energia entre sistemas e o conceito de entropia. Capacitar os egressos a resolverem problemas relacionados e compreenderem desafios em sua prática profissional.","rec":"Fenômenos Térmicos; Funções de Várias Variáveis","biblio":["CALLEN, Herbert B. Thermodynamics and an introduction to thermostatistics. 2. ed. New York: Wiley,1985. 493 p.","OLIVEIRA, Mario Jose de. Termodinâmica. Sao Paulo: Livraria da Fisica, 2005. 365 p.","SEARS, F. W.; SALINGER, Gerhard Termodinâmica, teoria cinética e termodinâmica estatística. 3. ed. Rio de Janeiro: Guanabara Dois, 1979. 402 p."],"next":"NHT3049","ementa_file":"NHT3049_15"},"NHBP001-23":{"nome":"Física Experimental I","creditos":"4 cr.","horas":"48h","regime":"0T-4P","categoria":"Física","cat_css":"obrig","ementa":"Introdução à Física como ciência experimental na formação de conhecimento. Tratamento de dados experimentais, análise de incertezas. Experimentos e conceitos envolvendo a metodologia da Física Experimental aplicados às leis de Newton. As leis de conservação de energia e momento. Dinâmica de corpos rígidos. Tensão e deformação. Elasticidade.","objetivo":"Introduzir os estudantes aos métodos de investigação experimental das ciências físicas, desenvolvendo habilidades como planejamento e execução de experimentos, análise de incertezas e dados experimentais. Abordar conteúdos baseados principalmente nas disciplinas de Fenômenos Mecânicos e Térmicos. Incentivar os estudantes a aprofundar seus conhecimentos teóricos para aplicá-los nos experimentos.","rec":"Fenômenos Mecânicos; Fenômenos Térmicos; Funções de Várias Variáveis","biblio":["PIACENTINI, João J. et al. Introdução ao laboratório de física. 5. ed. Florianópolis, SC: UFSC, 2015. 123 p., il. (Didática).","SERWAY, Raymond A; JEWETT, John W. Princípios de física: v. I. Mecânica Clássica e Relatividade. 3. ed. São Paulo: Thomson, 2007. v. 4. 1256 p.","VUOLO, José Henrique. Fundamentos da teoria de erros. 2. ed. São Paulo, SP: Blücher, 1996. xi, 249 p., il."],"next":"NHBP001","ementa_file":"NHBP001_23"},"MCTB010-13":{"nome":"Cálculo Vetorial e Tensorial","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Análise vetorial: campos vetoriais, operadores gradiente, divergente e rotacional. Integrais de caminho e superfície. Teoremas de Green, Gauss e Stokes. Teoria de potenciais, teorema de Helmholtz. Introdução ao cálculo tensorial e operadores diferenciais em coordenadas curvilíneas. Aplicações do cálculo vetorial e tensorial.","objetivo":"Compreender e analisar problemas de cálculo diferencial integral para funções de várias variáveis. Resolver problemas e aplicar integrais de linha, de campos escalares e vetoriais, ao cálculo de trabalho de uma força e circulação de campos em eletromagnetismo, bem como usar e analisar o teorema de Green para cálculo de integrais de linha e integrais duplas no plano, e suas aplicações. Realizar operações com integrais de superfície de campos escalares e aplicá-las no cálculo de massa, centro de massa e momento de inércia. Realizar operações com integrais de superfície de campos vetoriais e aplicar ao cálculo de fluxos de campos vetoriais, também usando o teorema de Gauss e o teorema de Stokes, suas ramificações e aplicações. Determinar potenciais escalares e vetoriais a partir de campos vetoriais; familiarizar-se com a teoria de potenciais e o teorema de Helmholtz. Compreender o conceito de operadores diferenciais em coordenadas curvilíneas e aplicá-los à solução de problemas. Compreender tensores cartesianos, em particular pseudo-vetores e pseudo- escalares, aplicando o delta de Kronecker e o tensor de Levi-Civita na resolução de problemas e aplicações. Usar a derivada covariante. Entender e resolver problemas de cálculo tensorial. Utilizar notação de índices para vetores e tensores. Utilizar as ferramentas aprendidas para resolver problemas de física e engenharia em duas ou mais dimensões (em particular na cinemática, mecânica, eletromagnetismo, hidrodinâmica, relatividade e gravitação).","rec":"Funções de Várias Variáveis","biblio":["APOSTOL, Tom Mike. Cálculo II: cálculo com funções de várias variáveis e álgebra linear, com aplicações às equações diferenciais e às probabilidades. Tradução de Joaquim Ferreira Marques. Waltham, USA: Reverté, c1996. xx, 752 p., il.","ARFKEN, George B.; WEBER, Hans J.; HARRIS, Frank E. Mathematical methods for physicists: a comprehensive guide. 7. ed. Waltham, USA: Academic Press, c2013. xiii, 1205 p., il.","ARFKEN, George B.; WEBER, Hans J. Física matemática: métodos matemáticos para engenharia e física. 6. ed. Rio de Janeiro, RJ: Elsevier: Campus, c2007. xii, 900.","BORISENKO, A. I.; TARAPOV, I. E. Vector and tensor analysis with applications. Edição de Richard Allan Silverman. New York, USA: Dover Publications, 1979. x, 257 p., il. 247"],"next":"MCTB010","ementa_file":"MCTB010_13"},"NHT3068-15":{"nome":"Mecânica Clássica I","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Cinemática, Dinâmica, leis de Newton e equação de movimento de uma partícula; Potenciais gravitacionais, linhas de força e superfícies equipotenciais; Movimento sob uma força central, teoremas de conservação, dinâmica orbital; Dinâmica de um sistema de muitas partículas; Movimento em um sistemas de referência não inerciais.","objetivo":"Ampliar, aprofundar e enriquecer o conhecimento dos estudantes acerca da mecânica de Newton. Compreender a origem dos diferentes teoremas de conservação da mecânica clássica. Capacitar os egressos a resolverem problemas relacionados e compreenderem desafios em sua prática profissional.","rec":"Fenômenos Mecânicos; Funções de Várias Variáveis","biblio":["SYMON, Keith R. Mechanics. 3. ed. Reading, USA: Addison-Wesley Publishing, 1971. xii, 639 p., il. (Addison-Wesley series in physics.).","THORNTON, Stephen T.; MARION, Jerry B. Dinâmica clássica de partículas e sistemas. São Paulo, SP: Cengage Learning, c2011. 605 p.","WATARI, Kazunori. Mecânica clássica. 2. ed. São Paulo, SP: Livraria da Física, 2004."],"next":"NHT3068","ementa_file":"NHT3068_15"},"NHBP002-23":{"nome":"Física Experimental II","creditos":"4 cr.","horas":"48h","regime":"0T-4P","categoria":"Física","cat_css":"obrig","ementa":"Experimentos e conceitos envolvendo a metodologia da Física Experimental. Hidrostática e Hidrodinâmica; Termodinâmica; Eletromagnetismo.","objetivo":"Desenvolver os métodos de investigação experimental das ciências físicas, com foco no planejamento e execução de experimentos, tratamentos e análise de incertezas e dados experimentais. Trabalhar de forma experimental conteúdos principalmente das disciplinas de Fenômenos Térmicos e Eletromagnéticos. Encorajar os estudantes a aprofundar seus conhecimentos teóricos para aplicá-los nos experimentos.","rec":"Física Experimental I; Fenômenos Eletromagnéticos","biblio":["SERWAY, Raymond A; JEWETT, John W. Princípios de Física: movimento ondulatório e termodinâmica. 3ed. São Paulo: Cengage Learning, 2004.v.2,669p.","SERWAY, Raymond A; JEWETT, John W. Princípios de Física: eletromagnetismo. 3ed. São Paulo: Cengage Learning, 2004.v.3,669p.","VUOLO, José Henrique. Fundamentos da teoria de erros. 2. ed. São Paulo, SP: Blücher, 1996. xi, 249 p., il."],"next":"NHBP002","ementa_file":"NHBP002_23"},"NHT3066-15":{"nome":"Variáveis Complexas e Aplicações","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Números complexos e forma polar. Funções complexas: limite, continuidade, derivação. Funções analíticas e as condições de Cauchy-Riemann. Funções exponencial, trigonométricas e hiperbólicas. Funções multivalentes, logaritmo. Integrais de linha, fórmula integral de Cauchy- Goursat e consequências. Séries e convergência, séries de Taylor e de Laurent. Singularidades e resíduos. Teorema dos resíduos e aplicação ao cálculo de integrais de funções reais. Transformações conformes e aplicações.","objetivo":"","rec":"Funções de Várias Variáveis","biblio":["ÁVILA, G. Variáveis Complexas e Aplicações. 3.ed. Rio de Janeiro: LTC, 2000. 271 p.","CHURCHILL, R. V.; BROWN, J. W. Variáveis Complexas e Aplicações. McGraw-Hill Higher Education.","DELYRA, J. L. Métodos Matemáticos para Física e Engenharia, v. 1 - Cálculo Complexo. 3.ed. São Paulo: Livraria da Física, 2014. 312 p."],"next":"NHT3066","ementa_file":"NHT3066_15"},"NHT3070-15":{"nome":"Eletromagnetismo I","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Lei de Coulomb. Campo elétrico. Potencial eletrostático. Lei de Gauss. Dipolo elétrico. Expansão multipolar. Equação de Laplace em uma, duas e três dimensões. Soluções da equação de Laplace para diversas condições de contorno. Polarização e campos eletrostáticos em meios dielétricos. Lei de Gauss em meios dielétricos. Equação de Laplace em meios dielétricos. Dielétricos lineares. Energia e trabalho eletrostático. Condutores. Capacitores e suas propriedades.","objetivo":"Ampliar, aprofundar e enriquecer o conhecimento dos estudantes em eletrostática no vácuo e em materiais dielétricos, capacitando e habilitando os egressos a resolverem problemas relacionados e compreenderem desafios em sua prática profissional.","rec":"Fenômenos Eletromagnéticos; Cálculo Vetorial e Tensorial","biblio":["BASSALO, José Maria Filardo. Eletrodinâmica clássica. São Paulo, SP: Livraria da Física, c2007. 385 p.","GRIFFITHS, David J. Eletrodinâmica. Tradução de Heloísa Coimbra de Souza. Revisão de Antonio Manoel Mansanares. 3. ed. São Paulo, SP: Pearson Education, c2011. xv, 402 p.","REITZ, John R; MILFORD, Frederick J. Foundations of electromagnetic theory. 4. ed. San Francisco, USA: Addison-Wesley Publishing, 1993. ix, 630 p."],"next":"NHT3070","ementa_file":"NHT3070_15"},"NHBP003-23":{"nome":"Física Experimental III","creditos":"4 cr.","horas":"48h","regime":"0T-4P","categoria":"Física","cat_css":"obrig","ementa":"Experimentos e conceitos envolvendo a metodologia da Física Experimental. Ondas, reflexão e refração. Interferência, superposição, e ondas estacionárias. Polarização e difração. Formação de Imagens, visão, lentes e espelhos. Interferômetro de Michelson. Absorção-Reflexão- Transmissão. Interação da Luz com a Matéria, espectroscopia atômica, efeito fotoelétrico. Experimento de Millikan e a medida da razão carga/massa do elétron.","objetivo":"Desenvolver os métodos de investigação experimental das ciências físicas, com foco no planejamento e execução de experimentos, tratamentos e análise de incertezas e dados experimentais. Trabalhar experimentalmente conteúdos principalmente das disciplinas de Fenômenos Eletromagnéticos, Física Quântica, e Óptica e Relatividade. Encorajar os estudantes a estudar e aprofundar seus conhecimentos teóricos para aplicá-los nos experimentos.","rec":"Física Experimental II; Física Quântica; Óptica e Relatividade","biblio":["SERWAY, Raymond A; JEWETT, John W. Princípios de Física: eletromagnetismo. 3ed. São Paulo: Cengage Learning, 2004.v.3,669p.","SERWAY, Raymond A.; JEWETT, John W. Princípios de física: óptica e física moderna. 3. ed. São Paulo, SP: Cengage Learning, 2010. (paginação variada), il.","VUOLO, José Henrique. Fundamentos da teoria de erros. 2. ed. São Paulo, SP: Blücher, 1996. xi, 249 p., il."],"next":"NHBP003","ementa_file":"NHBP003_23"},"NHT3067-15":{"nome":"Análise de Fourier e Aplicações","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Séries de Fourier, integração, diferenciação. Representação de funções por séries de Fourier e o fenômeno de Gibbs. Aplicações de séries de Fourier em problemas de contorno: equações do calor, de Laplace, de cordas e de membranas. Transformadas de Fourier, inversão, derivação e teorema de convolução. Função Delta de Dirac. Aplicações em problemas de contorno e na mecânica quântica. Transformadas de Laplace, inversão e aplicações.","objetivo":"","rec":"Funções de Várias Variáveis; Variáveis Complexas e Aplicações","biblio":["ARFKEN, GEORGE B.; WEBER, HANS J. Mathematical Methods for Physicists.","FIGUEIREDO,DJAIRO GUEDES DE, Análise de Fourier e Equações Diferenciais Parciais. JORGE L. DE LYRA, Métodos Matemáticos para Física e Engenharia. v. 2 - Transformadas de Fourier.","SPIEGEL, Murray - Análise de Fourier."],"next":"NHT3067","ementa_file":"NHT3067_15"},"NHBP007-23":{"nome":"Mecânica Quântica I","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Estrutura matemática: notação de Dirac, espaços de Hilbert discretos e contínuos. Postulados da mecânica quântica. Princípio de incerteza. Problemas unidimensionais e sistemas de dois níveis. Oscilador harmônico quântico e suas aplicações. Rotações e momento angular. Spin.","objetivo":"Obter domínio sobre o formalismo matemático da M.Q., seus postulados e algumas aplicações básicas. Em particular, saber utilizar os conceitos de operadores, vetores (kets) e funcionais (bras) no espaço de Hilbert. Saber escrever estados e operadores em bases distintas, calcular valores esperados e valores médios de quantidades físicas, saber resolver problemas unidimensionais e de momento angular.","rec":"Física Quântica; Funções de várias variáveis; Introdução às equações diferenciais; Algebra Linear","biblio":["COHEN-TANNOUDJI, Claude; DIU, Bernard; LALOË, Frank. Quantum mechanics. Tradução de Susan Reid Hemley, Nicole Ostrowsky, Dan Ostrowsky. New York, USA: Wiley-Interscience, c1977. 2 v., il. (Textbook Physics).","SAKURAI, J. J.; NAPOLITANO, Jim. Mecânica quântica moderna. Tradução de Sílvio Renato Dahmen. 2. ed. Porto Alegre, RS: Bookman, 2013. xix, 547 p., il.","SHANKAR, Ramamurti. Principles of quantum mechanics. 2. ed. New York, USA: Springer, 1994. 676 p."],"next":"NHBP007","ementa_file":"NHBP007_23"},"NHBP008-23":{"nome":"Mecânica Quântica II","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Física","cat_css":"obrig","ementa":"Momento angular: operadores L², Lz e harmônicos esféricos. Spin e matrizes de Pauli. Adição de momentos angulares: coeficientes de Clebsch-Gordan. Átomo de hidrogênio completo. Teoria de perturbação independente do tempo: caso não-degenerado e degenerado. Efeitos Zeeman e Stark. Perturbação dependente do tempo: regra de ouro de Fermi.","objetivo":"Aprofundar o formalismo da mecânica quântica em sistemas tridimensionais e desenvolver os métodos de aproximação fundamentais.","rec":"Mecânica Quântica I","biblio":["COHEN-TANNOUDJI, Claude; DIU, Bernard; LALOË, Frank. Quantum mechanics. Wiley, 1977.","SAKURAI, J. J.; NAPOLITANO, Jim. Modern Quantum Mechanics. Cambridge, 2020.","GRIFFITHS, D. J. Introduction to Quantum Mechanics. 3ª ed. Cambridge, 2018."],"next":"NHBP008","ementa_file":"NHBP008_23"},"NHBP004-23":{"nome":"Física Experimental IV","creditos":"4 cr.","horas":"48h","regime":"0T-4P","categoria":"Física","cat_css":"obrig","ementa":"Experimentos e conceitos envolvendo a metodologia da Física Experimental. Aplicações em Física Contemporânea, tais como Física da matéria condensada; Óptica Quântica; Microscopia Óptica e Eletrônica; Cristalografia e Difração de Raio-X; Informação Quântica; Espectroscopia.","objetivo":"Desenvolver os métodos de investigação experimental das ciências físicas, com foco no planejamento e execução de experimentos, tratamentos e análise de incertezas e dados experimentais. Trabalhar experimentalmente conteúdos das disciplinas de Eletromagnetismo I e Mecânica Quântica I, incluindo também temas como Física da Matéria Condensada e Óptica Moderna. Encorajar os estudantes a aprofundar seus conhecimentos teóricos para aplicá-los nos experimentos.","rec":"Eletromagnetismo I; Óptica e Relatividade; Mecânica Quântica I; Variáveis Complexas e Aplicações; Análise de Fourier e Aplicações; Física Experimental III","biblio":["BORN, Max; WOLF, Emil. Principles of optics: eletromagnetic theory of propagation, interference and diffraction of light. 7. ed. Cambridge, GBR: Cambridge University Press, c1999. xxxiii, 952 p.","KITTEL, Charles. Introdução à física do estado sólido. Tradução de Ronaldo Sérgio de Biasi. 8. ed. Rio de Janeiro, RJ: LTC, 2006. xxi, 578 p., il.","MELISSINOS, Adrian C; NAPOLITANO, Jim. Experiments in modern physics. 2.ed. Amsterdam: Academic Press, 2003. 527 p."],"next":"NHBP004","ementa_file":"NHBP004_23"},"NHT3069-15":{"nome":"Mecânica Clássica II","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Princípio variacional e equação de Lagrange. Exemplos e aplicações da equação de Lagrange em problemas de força central; colchetes de Poisson, ação em função das coordenadas, variáveis de ângulo e ação, transformações canônicas, teorema de Liouville, Equações de Hamilton, equação de Hamilton- Jacobi, , invariantes adiabáticos.","objetivo":"","rec":"Mecânica Clássica I; Cálculo Vetorial e Tensorial","biblio":["CORBEN, H. C.; STEHLE, Philip. Classical mechanics. 2nd ed. New York: Dover Publications, 1994. 389 p.","GOLDSTEIN, Herbert; POOLE, Charles; SAFKO, John. Classical mechanics. 3. ed. San Francisco, EUA: Addison Wesley, 2002. 638 p.","LEMOS, Nivaldo A. Mecânica Analítica. 2. ed. Sao Paulo: Livraria da Física, 2007. 386 p."],"next":"NHT3069","ementa_file":"NHT3069_15"},"NHT3071-15":{"nome":"Eletromagnetismo II","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Corrente elétrica: densidade de corrente, equação de continuidade. Lei de Ohm: condutividade; correntes estacionárias em meios contínuos: equação de Laplace. Passagem para o equilíbrio eletrostático: tempo de relaxação. Campo magnético: forças sobre elementos de corrente, lei de Biot e Savart, lei circuital de Ampére. Potencial vetor; potencial escalar; fluxo magnético. Condições de contorno sobre vetores de campo. Magnetização: densidade de dipolo magnético. Energia magnética, forças e torques. campo magnético na matéria: Suscetibilidade magnética. Permeabilidade magnética. Histerese. diamagnetismo, paramagnetismo, ferromagnetismo. Indução eletromagnética: Lei de Faraday-Henry, auto- indutância, indutância mútua, fórmula de Neumann.","objetivo":"","rec":"Eletromagnetismo I; Cálculo Vetorial e Tensorial","biblio":["GRIFFITHS, David J. Introduction to electrodynamics. 3. ed. Upper Saddle River, N.J: Prentice Hall, 1999. 576 p.","HEALD, M. A.; MARION, J. B. Classical electromagnetic radiation. Fort Worth: Brooks Cole, 1994. 572 p.","REITZ, John R.; MILFORD, Frederick J.; CHRISTY, Robert W. Fundamentos da teoria eletromagnética. Rio de Janeiro: Elsevier, 1982. 516 p."],"next":"NHT3071","ementa_file":"NHT3071_15"},"NHZ3075-15":{"nome":"Mecânica Clássica III","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Dinâmica de corpos rígidos; Pequenas oscilações, osciladores acoplados e modos normais; Teoria de Perturbação e aplicações; Introdução a sistemas não lineares e caos.","objetivo":"","rec":"Mecânica Clássica II; Variáveis Complexas e Aplicações","biblio":["GOLDSTEIN, H., POLE, C., SAFKO, J. Classical Mechanics.","LEMOS, N.A. Mecânica Analítica.","THORNTON, S., MARION, J.B. Classical Dynamics of Particle and Systems."],"next":"NHZ3075","ementa_file":"NHZ3075_15"},"NHZ3076-15":{"nome":"Eletromagnetismo III","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Corrente de deslocamento: lei de Ampere-Maxwell, equações de Maxwell. Energia eletromagnética. Equação de onda: condições de contorno sobre campos, fontes da equação de onda. Ondas planas monocromáticas em meios não-condutores: polarização, densidade de energia, fluxo de energia. Ondas planas monocromáticas em meios condutores. Reflexão e refração. ngulo de Brewster. Coeficientes de Fresnel. Reflexão e transmissão por camada delgada. Propagação entre placas paralelas: guia de ondas, ressonadores de cavidade. Modelo de Drude-Lorentz: absorção na ressonância por cargas ligadas, teoria do elétron livre de Drude. Radiação de dipolo oscilante. Radiação de antena de meia onda. Radiação de grupo de cargas em movimento. Potenciais de Lienard-Wiechert.","objetivo":"","rec":"Eletromagnetismo II; Cálculo Vetorial e Tensorial; Análise de Fourier e Aplicações","biblio":["GRIFFITHS, David J. Introduction to electrodynamics. 3. ed. Upper Saddle River, N.J: Prentice Hall, 1999.576 p.","HEALD, Mark, A.; MARION, Jerry B. Classical electromagnetic radiation. Brooks Cole, 1994.","REITZ, John R.; MILFORD, Frederick J.; CHRISTY, Robert W. Fundamentos da teoria eletromagnética. Rio de Janeiro: Elsevier, 1982. 516 p."],"next":"NHZ3076","ementa_file":"NHZ3076_15"},"NHBP005-23":{"nome":"Mecânica Estatística I","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Revisão de Termodinâmica e variáveis aleatórias. Ensemble microcanônico, canônico e gran- canônico. Aplicações: gás ideal clássico, gás ideal com graus de liberdade internos, sólido de Einstein, paramagnetismo clássico. Gases ideais quânticos: estatística de Bose-Einstein e de Fermi-Dirac. Aplicações: gás de elétrons relativísticos, sólido de Debye, radiação de corpo negro.","objetivo":"Apresentar os princípios básicos da Mecânica Estatística e sua aplicabilidade em diversos problemas físicos relevantes. Desenvolver capacidade de abstração, transposição de conhecimentos, manipulação numérica e solução de problemas.","rec":"Mecânica Clássica I; Princípios de Termodinâmica","biblio":["GREINER, Walter et al. Thermodynamics and statistical mechanics. New York, USA: Springer, c2004. xii, 463. (Classical theoretical physics).","PATHRIA, R. K. Statistical mechanics. 2. ed. Waterloo, CAN: Elsevier, 1996. 529 p. ISBN 750624698.","SALINAS, Sílvio Roberto Azevedo. Introdução à física estatística. 2. ed. São Paulo, SP: Edusp, 1999. 464 p., il. (Acadêmica, v.9)."],"next":"NHBP005","ementa_file":"NHBP005_23"},"NHZ3077-15":{"nome":"Mecânica Quântica III","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Introdução a teoria de espalhamento. Partículas Idênticas. Operador Densidade. Representação de Heisenberg e Interação. Integrais de caminho.","objetivo":"Saber descrever um espalhamento estacionário e calcular a seção de choque de espalhamento. Compreender o problema de partículas idênticas, saber (anti-)simetrizar funções de ondas de acordo com a estatística de Bósons e Férmions, saber escrever o operador densidade, a sua evolução temporal e encontrar valores médios, saber resolver problemas da M.Q. na representação de Heisenberg e de interação. Compreender conceitos básicos de integrais de caminho em M.Q.","rec":"Mecânica Quântica II","biblio":["COHEN-TANNOUDJI, Claude; DIU, Bernard; LALOË, Frank. Quantum mechanics. Tradução de Susan Reid Hemley, Nicole Ostrowsky, Dan Ostrowsky. New York, USA: Wiley-Interscience, c1977. 2 v., il. (Textbook Physics).","FETTER, Alexander L.; WALECKA, John Dirk. Quantum theory of many-particle systems. Mineola, USA: Dover Publications, 2003. xvi, 601 p., il.","SAKURAI, J. J.; NAPOLITANO, Jim. Mecânica quântica moderna. Tradução de Sílvio Renato Dahmen. 2. ed. Porto Alegre, RS: Bookman, 2013. xix, 547 p., il."],"next":"NHZ3077","ementa_file":"NHZ3077_15"},"NHBP006-23":{"nome":"Mecânica Estatística II","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Gases Reais. Transições de fase. Modelos de rede, modelo de Ising. Teoria cinética dos gases, equação de Boltzmann. Métodos estocásticos: a equação de Langevin, a equação de Fokker- Planck, a equação mestra.","objetivo":"Apresentar os princípios básicos da Mecânica Estatística e sua aplicabilidade em diversos problemas físicos relevantes. Desenvolver capacidade de abstração, transposição de conhecimentos, manipulação numérica e solução de problemas.","rec":"Mecânica Clássica I; Princípios de Termodinâmica; Mecânica Estatística I","biblio":["GREINER, Walter et al. Thermodynamics and statistical mechanics. New York, USA: Springer, c2004. xii, 463. (Classical theoretical physics).","PATHRIA, R. K. Statistical mechanics. 2. ed. Waterloo, CAN: Elsevier, 1996. 529 p. ISBN 750624698.","SALINAS, Sílvio Roberto Azevedo. Introdução à física estatística. 2. ed. São Paulo, SP: Edusp, 1999. 464 p., il. (Acadêmica, v.9)."],"next":"NHBP006","ementa_file":"NHBP006_23"},"NHBP009-23":{"nome":"Mecânica Quântica IV","creditos":"4 cr.","horas":"48h","regime":"4T-0P","categoria":"Pesquisador","cat_css":"pesq","ementa":"Introdução à Mecânica Quântica relativística. Equação de Dirac. Segunda Quantização (aplicações: gás de férmions e bósons). Quantização do campo eletromagnético.","objetivo":"Apreender sobre os desafios de uma formulação relativística da M.Q. Adquirir conhecimentos básicos sobre a Eq. de Dirac e suas principais consequências, como as correções finas para o átomo de Hidrogênio e o acoplamento spin-campo magnético. Compreender a formulação da M.Q. no espaço de Fock e a quantização do campo eletromagnético em termos de operadores de criação e aniquilação.","rec":"Mecânica Quântica III","biblio":["COHEN-TANNOUDJI, Claude; DIU, Bernard; LALOË, Frank. Quantum mechanics. Tradução de Susan Reid Hemley, Nicole Ostrowsky, Dan Ostrowsky. New York, USA: Wiley-Interscience, c1977. 2 v., il. (Textbook Physics).","FETTER, Alexander L.; WALECKA, John Dirk. Quantum theory of many-particle systems. Mineola, USA: Dover Publications, 2003. xvi, 601 p., il.","SAKURAI, J. J.; NAPOLITANO, Jim. Mecânica quântica moderna. Tradução de Sílvio Renato Dahmen. 2. ed. Porto Alegre, RS: Bookman, 2013. xix, 547 p., il."],"next":"NHBP009","ementa_file":"NHBP009_23"}};
-var catMeta = {
-  bct:   {color:'#10b981', label:'BC&T'},
-  obrig: {color:'#3b82f6', label:'Física · Obrigatória'},
-  pesq:  {color:'#f59e0b', label:'Pesquisador'},
-  hum:   {color:'#ef4444', label:'Humanidades'},
-  opt:   {color:'#8b5cf6', label:'Opção Livre'}
-};
-function openModal(code) {
-  var d = DB[code];
-  if (!d) { console.error('not found:', code); return; }
-  var meta = catMeta[d.cat_css] || catMeta.opt;
-  document.getElementById('mstripe').className = 'mstripe s-' + d.cat_css;
-  document.getElementById('mcode').textContent = code;
-  var pill = document.getElementById('mpill');
-  pill.textContent = meta.label;
-  pill.style.color = meta.color;
-  pill.style.borderColor = meta.color;
-  pill.style.background = meta.color + '1a';
-  document.getElementById('mtitle').textContent = d.nome;
-  document.getElementById('mementa').textContent = d.ementa;
-  document.getElementById('mobjetivo').textContent = d.objetivo;
-  document.getElementById('mrec').textContent = d.rec || 'Sem recomendação formal.';
-  var chips = document.getElementById('mchips');
-  chips.innerHTML = '';
-  if (d.creditos) { var c1=document.createElement('span'); c1.className='chip'; c1.textContent='⚡ '+d.creditos; chips.appendChild(c1); }
-  if (d.horas)    { var c2=document.createElement('span'); c2.className='chip'; c2.textContent='⏱ '+d.horas;    chips.appendChild(c2); }
-  if (d.regime)   { var c3=document.createElement('span'); c3.className='chip'; c3.textContent=d.regime;             chips.appendChild(c3); }
-  var bl = document.getElementById('mbiblio');
-  bl.innerHTML = '';
-  (d.biblio||[]).forEach(function(b){ var li=document.createElement('li'); li.textContent=b; bl.appendChild(li); });
-  var nc = d.next || code.split('-')[0];
-  document.getElementById('mbtn-next').href = 'https://next.ufabc.edu.br/graduacao/disciplinas?q=' + nc;
-  document.getElementById('overlay').classList.add('open');
-  document.body.style.overflow='hidden';
-}
-function closeModal(){
-  document.getElementById('overlay').classList.remove('open');
-  document.body.style.overflow='';
-}
-function closeOnBg(e){ if(e.target===document.getElementById('overlay')) closeModal(); }
-document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
-function switchTab(t){
-  document.querySelectorAll('.subtab').forEach(function(el,i){
-    el.classList.toggle('active',(i===0&&t==='inter')||(i===1&&t==='pesq'));
-  });
-  document.querySelectorAll('.roadmap').forEach(function(r){ r.classList.remove('active'); });
-  document.getElementById('roadmap-'+t).classList.add('active');
-}
-function switchPage(p) {
-  var pages = ['intro','roadmap','ol'];
-  document.querySelectorAll('.nav-tab').forEach(function(el,i){ el.classList.toggle('active', pages[i]===p); });
-  document.querySelectorAll('.page').forEach(function(el){ el.classList.remove('active'); });
-  document.getElementById('page-'+p).classList.add('active');
-}
-function filterOL() {}
-
-/* ===== OL CARDS ===== */
-var OL_DATA = [
-  {code:'MCTA001-17',nome:'Algoritmos e Estruturas de Dados I',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Revisão de algoritmos básicos e estruturas de dados fundamentais: listas, filas, pilhas, árvores binárias, grafos. Análise de complexidade. Ordenação e busca.',
-   biblio:['CORMEN, T. H. et al. Introdução a Algoritmos. Elsevier, 2012.','SEDGEWICK, R. Algorithms. 4. ed. Addison-Wesley, 2011.']},
-  {code:'ESTA005-17',nome:'Análise de Sistemas Dinâmicos Lineares',cr:'3 cr.',h:'36h',reg:'3T-0P',
-   ementa:'Representação de sistemas lineares em espaço de estados. Transformadas de Laplace e Z. Funções de transferência. Estabilidade, controlabilidade e observabilidade.',
-   biblio:['OGATA, K. Engenharia de Controle Moderno. Pearson, 2010.','CHEN, C.-T. Linear System Theory and Design. Oxford, 1999.']},
-  {code:'MCTB004-17',nome:'Análise no Rn I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Sequências e séries de funções, convergência uniforme. Diferenciação e integração em Rn. Teorema da função implícita e inversa. Subvariedades diferenciáveis.',
-   biblio:['LIMA, E. L. Análise Real. v. 1 e 2. IMPA, 2014.','APOSTOL, T. M. Mathematical Analysis. 2. ed. Addison-Wesley, 1974.']},
-  {code:'MCBM002-23',nome:'Análise Real I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Números reais. Sequências e séries. Limites. Continuidade e derivabilidade. Integral de Riemann. Teorema fundamental do cálculo.',
-   biblio:['LIMA, E. L. Análise Real. v. 1. IMPA, 2014.','RUDIN, W. Principles of Mathematical Analysis. 3. ed. McGraw-Hill, 1976.']},
-  {code:'MCTB006-13',nome:'Análise Real II',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Continuação de Análise Real I. Funções de várias variáveis, integrais múltiplas, equações diferenciais no contexto da análise.',
-   biblio:['LIMA, E. L. Análise Real. v. 2. IMPA, 2014.','APOSTOL, T. M. Mathematical Analysis. Addison-Wesley, 1974.']},
-  {code:'MCTA037-17',nome:'Banco de Dados',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Modelo relacional, SQL, normalização, transações. Bancos NoSQL. Modelagem e projeto de banco de dados.',
-   biblio:['RAMAKRISHNAN, R.; GEHRKE, J. Database Management Systems. 3. ed. McGraw-Hill, 2003.','DATE, C. J. Introdução a Sistemas de Bancos de Dados. Elsevier, 2004.']},
-  {code:'NHZ1003-15',nome:'Biofísica',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Aplicação de princípios físicos a sistemas biológicos: difusão, bioacústica, eletrofisiologia, bióptica, biocalor, transporte em membranas.',
-   biblio:['NELSON, P. Biological Physics. W. H. Freeman, 2004.','COTTERILL, R. M. J. Biophysics: An Introduction. Wiley, 2002.']},
-  {code:'MCNC001-23',nome:'Biofísica de Membranas',cr:'6 cr.',h:'72h',reg:'4T-2P',
-   ementa:'Estrutura e propriedades de membranas biológicas. Transporte iônico, canais, equilíbrio eletrostático em membranas biológicas.',
-   biblio:['GENNIS, R. B. Biomembranes: Molecular Structure and Function. Springer, 1989.','ISRAELACHVILI, J. Intermolecular and Surface Forces. Academic Press, 2011.']},
-  {code:'ESTM014-17',nome:'Caracterização de Materiais',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Técnicas de caracterização estrutural, óptica, elétrica e magnética de materiais: DRX, MEV, AFM, espectroscopia, técnicas térmicas.',
-   biblio:['CULLITY, B. D.; STOCK, S. R. Elements of X-Ray Diffraction. 3. ed. Pearson, 2001.','GOLDSTEIN, J. et al. Scanning Electron Microscopy and X-Ray Microanalysis. Springer, 2003.']},
-  {code:'ESTM004-17',nome:'Ciência dos Materiais',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estrutura cristalina e amorfa. Defeitos, ligas metálicas, cerâmicas, polímeros, semicondutores. Propriedades mecânicas, elétricas e ópticas.',
-   biblio:['CALLISTER, W. D. Ciência e Engenharia de Materiais. LTC, 2012.','SHACKELFORD, J. F. Ciência dos Materiais. Pearson, 2008.']},
-  {code:'ESZU022-17',nome:'Ciências Atmosféricas',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Composição e estrutura da atmosfera. Radiação solar, balanço energético. Dinâmica atmosférica, meteorologia e climatologia básica.',
-   biblio:['WALLACE, J. M.; HOBBS, P. V. Atmospheric Science. 2. ed. Academic Press, 2006.','AGUADO, E.; BURT, J. E. Understanding Weather and Climate. Pearson, 2012.']},
-  {code:'ESTO001-17',nome:'Circuitos Elétricos e Fotônica',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Circuitos de corrente contínua e alternada. Amplificadores operacionais. Fotodetectores, LEDs, lasers semicondutores, fibras ópticas.',
-   biblio:['HAYT, W. H.; KEMMERLY, J. E. Análise de Circuitos em Engenharia. McGraw-Hill, 2012.','SALEH, B. E. A.; TEICH, M. C. Fundamentals of Photonics. 2. ed. Wiley, 2007.']},
-  {code:'NHZ3082-15',nome:'Cristalografia e difração de raios X',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Estruturas cristalinas, grupos de simetria, redes de Bravais. Difração de raios X, elétrons e nêutrons. Método de Rietveld.',
-   biblio:['CULLITY, B. D.; STOCK, S. R. Elements of X-Ray Diffraction. Pearson, 2001.','GIACOVAZZO, C. et al. Fundamentals of Crystallography. IUCr/Oxford, 2011.']},
-  {code:'NHZ3002-15',nome:'Dinâmica Não Linear e Caos',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Sistemas dinâmicos não lineares. Pontos fixos, bifurcações, ciclos limite. Atratores estranhos, expoentes de Lyapunov, fractais.',
-   biblio:['STROGATZ, S. H. Nonlinear Dynamics and Chaos. 2. ed. Westview Press, 2015.','GUCKENHEIMER, J.; HOLMES, P. Nonlinear Oscillations, Dynamical Systems, and Bifurcations. Springer, 1983.']},
-  {code:'ESZU025-17',nome:'Educação Ambiental',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Conceitos de educação ambiental formal e não-formal. Legislação ambiental brasileira. Projetos de intervenção socioambiental.',
-   biblio:['LEFF, E. Epistemologia Ambiental. Cortez, 2001.','REIGOTA, M. O que é Educação Ambiental. Brasiliense, 2009.']},
-  {code:'ESTA018-17',nome:'Eletromagnetismo Aplicado',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Aplicações das equações de Maxwell. Antenas, linhas de transmissão, guias de onda, cavidades ressonantes, compatibilidade eletromagnética.',
-   biblio:['BALANIS, C. A. Antenna Theory: Analysis and Design. 3. ed. Wiley, 2005.','POZAR, D. M. Microwave Engineering. 4. ed. Wiley, 2011.']},
-  {code:'NHT3071-15',nome:'Eletromagnetismo II',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Corrente elétrica, Lei de Ohm microscópica. Campo magnético na matéria: diamagnetos, paramagnetos, ferromagnetos. Indução eletromagnética: Lei de Faraday-Henry.',
-   biblio:['GRIFFITHS, D. J. Introduction to Electrodynamics. 4. ed. Cambridge, 2017.','REITZ, J. R.; MILFORD, F. J.; CHRISTY, R. W. Fundamentos da Teoria Eletromagnética. Elsevier, 1982.']},
-  {code:'NHZ3076-15',nome:'Eletromagnetismo III',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Equações de Maxwell completas. Ondas eletromagnéticas em meios. Reflexão, refração, guias de onda. Radiação de dipolos e potenciais de Liénard-Wiechert.',
-   biblio:['GRIFFITHS, D. J. Introduction to Electrodynamics. 4. ed. Cambridge, 2017.','HEALD, M. A.; MARION, J. B. Classical Electromagnetic Radiation. Brooks Cole, 1994.']},
-  {code:'NHZ3078-15',nome:'Equações Diferenciais Parciais Aplicadas',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Equação de calor, onda e Laplace. Condições de contorno. Métodos de separação de variáveis, funções de Green, transformadas integrais.',
-   biblio:['STRAUSS, W. A. Partial Differential Equations: An Introduction. 2. ed. Wiley, 2008.','EVANS, L. C. Partial Differential Equations. AMS, 2010.']},
-  {code:'NHT4007-15',nome:'Espectroscopia',cr:'6 cr.',h:'72h',reg:'4T-2P',
-   ementa:'Espectroscopia óptica, infravermelho, Raman, RMN, Mössbauer, fotoelétrons (XPS). Interpretação de espectros e técnicas de análise.',
-   biblio:['ATKINS, P.; JONES, L. Princípios de Química. 5. ed. Bookman, 2011.','HOLLAS, J. M. Modern Spectroscopy. 4. ed. Wiley, 2004.']},
-  {code:'BHO0101-15',nome:'Estado e Relações de Poder',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Teoria política clássica e contemporânea. Estado, poder, democracia, soberania, cidadania.',
-   biblio:['BOBBIO, N. Estado, Governo, Sociedade. Paz e Terra, 1987.','WEBER, M. Economia e Sociedade. UnB, 1999.']},
-  {code:'ESTM001-17',nome:'Estado Sólido',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estrutura de bandas, modelo de Drude e Sommerfeld. Metais, semicondutores, isolantes. Fônons, calor específico. Introdução à supercondutividade.',
-   biblio:['KITTEL, C. Introdução à Física do Estado Sólido. 8. ed. LTC, 2006.','ASHCROFT, N. W.; MERMIN, N. D. Solid State Physics. Harcourt, 1976.']},
-  {code:'NHZ3007-15',nome:'Estrutura Atômica e Molecular',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estrutura eletrônica de átomos e moléculas. Teoria orbital molecular, ligações químicas quânticas, propriedades espectroscópicas.',
-   biblio:['LEVINE, I. N. Quantum Chemistry. 7. ed. Pearson, 2013.','ATKINS, P.; FRIEDMAN, R. Molecular Quantum Mechanics. 5. ed. Oxford, 2011.']},
-  {code:'NHBQ005-22',nome:'Estrutura da Matéria Avançada',cr:'6 cr.',h:'72h',reg:'2T-4P',
-   ementa:'Exploração experimental avançada da estrutura da matéria. Técnicas espectroscópicas, difração e caracterização de materiais.',
-   biblio:['EISBERG, R.; RESNICK, R. Física Quântica. Campus, 1979.','SAKURAI, J. J. Modern Quantum Mechanics. Cambridge, 2020.']},
-  {code:'BHQ0004-19',nome:'Estudos de Gênero',cr:'3 cr.',h:'36h',reg:'3T-0P',
-   ementa:'Conceitos de gênero, feminismo, interseccionalidade. Ciência e tecnologia na perspectiva de gênero.',
-   biblio:['BUTLER, J. Problemas de Gênero. Civilização Brasileira, 2003.','SCOTT, J. Gênero: uma categoria útil de análise histórica. Educação & Realidade, 1995.']},
-  {code:'BHQ0002-15',nome:'Estudos Étnico-Raciais',cr:'3 cr.',h:'36h',reg:'3T-0P',
-   ementa:'Raça, etnicidade, racismo estrutural. Relações raciais no Brasil e no mundo. Políticas de ação afirmativa.',
-   biblio:['MUNANGA, K. Rediscutindo a Mestiçagem no Brasil. Autêntica, 2008.','HASENBALG, C. Discriminação e Desigualdades Raciais no Brasil. IUPERJ, 2005.']},
-  {code:'NHH2009-13',nome:'Ética',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Fundamentos de ética filosófica. Correntes éticas: utilitarismo, deontologia, teoria da virtude. Ética aplicada à ciência e tecnologia.',
-   biblio:['RACHELS, J. The Elements of Moral Philosophy. McGraw-Hill, 2010.','SINGER, P. Ética Prática. Martins Fontes, 2002.']},
-  {code:'BHP0001-15',nome:'Ética e Justiça',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Filosofia moral e política. Justiça, direitos, liberdade, igualdade. Rawls, Nozick, Sen e outros.',
-   biblio:['RAWLS, J. Uma Teoria da Justiça. Martins Fontes, 2000.','SANDEL, M. Justiça: O que é Fazer a Coisa Certa. Civilização Brasileira, 2011.']},
-  {code:'NHZ3008-22',nome:'Evolução da Física I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'História e filosofia da física. Do mecanicismo à termodinâmica, eletromagnetismo, relatividade e mecânica quântica.',
-   biblio:['KUHN, T. S. A Estrutura das Revoluções Científicas. Perspectiva, 2013.','PAIS, A. Subtle is the Lord: The Science and Life of Albert Einstein. Oxford, 1982.']},
-  {code:'ESTO016-17',nome:'Fenômenos de Transporte',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Transporte de massa, calor e momento. Equações constitutivas. Convecção, difusão, condução. Analogias entre os fenômenos.',
-   biblio:['BIRD, R. B.; STEWART, W. E.; LIGHTFOOT, E. N. Transport Phenomena. 2. ed. Wiley, 2007.','INCROPERA, F. P. et al. Fundamentos de Transferência de Calor e Massa. LTC, 2008.']},
-  {code:'NHZ3010-15',nome:'Física Computacional',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Métodos numéricos em física: integração, EDOs, autovalores. Método de Monte Carlo. Programação científica em Python/C++.',
-   biblio:['NEWMAN, M. Computational Physics. CreateSpace, 2013.','LANDAU, R. H.; PÁEZ, M. J.; BORDEIANU, C. C. Computational Physics. Wiley-VCH, 2015.']},
-  {code:'NHZ3011-15',nome:'Física de Semicondutores',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Bandas eletrônicas em semicondutores. Dopagem, junções p-n, transistores de efeito de campo, optoeletrônica.',
-   biblio:['NEAMEN, D. A. Semiconductor Physics and Devices. 4. ed. McGraw-Hill, 2012.','SZE, S. M.; NG, K. K. Physics of Semiconductor Devices. 3. ed. Wiley, 2006.']},
-  {code:'NHT3012-15',nome:'Física do Contínuo',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Mecânica do contínuo. Tensores de tensão e deformação. Fluidos newtonianos, elasticidade, ondas em meios contínuos.',
-   biblio:['SPENCER, A. J. M. Continuum Mechanics. Dover, 2004.','MALVERN, L. E. Introduction to the Mechanics of a Continuous Medium. Prentice Hall, 1969.']},
-  {code:'NHZ3084-15',nome:'Física do Meio Ambiente',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Física aplicada a problemas ambientais: energia solar, vento, poluição atmosférica, radiação, mudanças climáticas.',
-   biblio:['FLEAGLE, R. G.; BUSINGER, J. A. An Introduction to Atmospheric Physics. Academic Press, 1980.','BOEKER, E.; VAN GRONDELLE, R. Environmental Physics. 3. ed. Wiley, 2011.']},
-  {code:'ESTB023-17',nome:'Física Médica I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Aplicações da física na medicina. Radiação ionizante, diagnóstico por imagem, radioterapia, dosimetria, proteção radiológica.',
-   biblio:['KHAN, F. M.; GIBBONS, J. P. The Physics of Radiation Therapy. 5. ed. LWW, 2014.','BUSHBERG, J. T. et al. The Essential Physics of Medical Imaging. 3. ed. LWW, 2011.']},
-  {code:'ESTB030-17',nome:'Física Médica II',cr:'2 cr.',h:'24h',reg:'2T-0P',
-   ementa:'Aprofundamento em técnicas de física médica. Controle de qualidade em radiodiagnóstico, proteção radiológica avançada.',
-   biblio:['KHAN, F. M. The Physics of Radiation Therapy. LWW, 2014.','IAEA. Quality Assurance in Radiotherapy. Viena, 1988.']},
-  {code:'NHT3064-15',nome:'Física Ondulatória',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Oscilações e ondas mecânicas e eletromagnéticas. Interferência, difração, dispersão. Ondas estacionárias, polarização.',
-   biblio:['MAIN, I. G. Vibrations and Waves in Physics. 3. ed. Cambridge, 1993.','FRENCH, A. P. Vibrations and Waves. MIT Press, 2003.']},
-  {code:'NHZ3020-15',nome:'Fundamentos da Relatividade Geral',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Geometria diferencial riemanniana. Equações de campo de Einstein. Soluções de Schwarzschild, buracos negros, cosmologia relativística.',
-   biblio:['SCHUTZ, B. F. A First Course in General Relativity. 2. ed. Cambridge, 2009.','WALD, R. M. General Relativity. Chicago, 1984.']},
-  {code:'ESTE015-17',nome:'Fundamentos de Conversão de Energia Elétrica',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Máquinas de corrente contínua, transformadores, motores de indução. Conversão eletromecânica de energia.',
-   biblio:['CHAPMAN, S. J. Fundamentos de Máquinas Elétricas. McGraw-Hill, 2013.','FITZGERALD, A. E.; KINGSLEY, C.; UMANS, S. D. Máquinas Elétricas. McGraw-Hill, 2006.']},
-  {code:'MCTB016-13',nome:'Geometria Diferencial I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Curvas e superfícies no espaço euclidiano. Curvatura, torção, formas fundamentais, métricas riemannianas básicas.',
-   biblio:['DO CARMO, M. P. Geometria Diferencial de Curvas e Superfícies. SBM, 2010.','PRESSLEY, A. Elementary Differential Geometry. 2. ed. Springer, 2010.']},
-  {code:'BHQ0001-15',nome:'Identidade e Cultura',cr:'3 cr.',h:'36h',reg:'3T-0P',
-   ementa:'Identidade, cultura, diversidade. Perspectivas sociológicas e antropológicas sobre identidade individual e coletiva.',
-   biblio:['HALL, S. A Identidade Cultural na Pós-Modernidade. DP&A, 2006.','BAUMAN, Z. Identidade. Zahar, 2005.']},
-  {code:'MCZB012-13',nome:'Inferência Estatística',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estimação pontual e intervalar. Testes de hipóteses. Regressão linear. Métodos bayesianos básicos.',
-   biblio:['CASELLA, G.; BERGER, R. L. Statistical Inference. 2. ed. Duxbury, 2002.','MONTGOMERY, D. C.; RUNGER, G. C. Estatística Aplicada e Probabilidade para Engenheiros. LTC, 2012.']},
-  {code:'MCTA014-15',nome:'Inteligência Artificial',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Busca heurística, representação de conhecimento, aprendizado de máquina, redes neurais, processamento de linguagem natural.',
-   biblio:['RUSSELL, S.; NORVIG, P. Artificial Intelligence: A Modern Approach. 4. ed. Pearson, 2020.','BISHOP, C. M. Pattern Recognition and Machine Learning. Springer, 2006.']},
-  {code:'BHQ0003-15',nome:'Interpretações do Brasil',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Clássicos do pensamento social brasileiro. Casa-grande e senzala, Raízes do Brasil, Formação do Brasil Contemporâneo.',
-   biblio:['FREYRE, G. Casa-Grande e Senzala. Record, 2001.','HOLANDA, S. B. Raízes do Brasil. Companhia das Letras, 1995.']},
-  {code:'NHZ3023-15',nome:'Introdução à Cosmologia',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Modelo padrão cosmológico, expansão do universo, radiação cósmica de fundo, matéria escura e energia escura.',
-   biblio:['RYDEN, B. Introduction to Cosmology. 2. ed. Cambridge, 2017.','DODELSON, S. Modern Cosmology. Academic Press, 2003.']},
-  {code:'NHZ3024-15',nome:'Introdução à Física de Partículas Elementares',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Modelo Padrão: quarks, léptons, bosons de gauge. Leis de conservação. Física experimental de altas energias.',
-   biblio:['GRIFFITHS, D. J. Introduction to Elementary Particles. 2. ed. Wiley-VCH, 2008.','HALZEN, F.; MARTIN, A. D. Quarks and Leptons. Wiley, 1984.']},
-  {code:'NHZ3083-15',nome:'Introdução à Física Estelar',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estrutura estelar, equilíbrio hidrostático, fusão nuclear, evolução estelar, anãs brancas, estrelas de nêutrons.',
-   biblio:['PRIALNIK, D. An Introduction to the Theory of Stellar Structure and Evolution. 2. ed. Cambridge, 2010.','KIPPENHAHN, R.; WEIGERT, A.; WEISS, A. Stellar Structure and Evolution. 2. ed. Springer, 2012.']},
-  {code:'NHZ3026-15',nome:'Introdução à Física Nuclear',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estrutura do núcleo, modelos nucleares, radioatividade, reações nucleares, fissão e fusão nuclear.',
-   biblio:['KRANE, K. S. Introductory Nuclear Physics. Wiley, 1988.','BERTULANI, C. A. Nuclear Physics in a Nutshell. Princeton, 2007.']},
-  {code:'MCTC002-15',nome:'Introdução à Neurociência',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Neurônios, sinapses, circuitos neurais, processamento sensorial, aprendizagem e cognição.',
-   biblio:['KANDEL, E. R. et al. Principles of Neural Science. 5. ed. McGraw-Hill, 2012.','BEAR, M. F.; CONNORS, B. W.; PARADISO, M. A. Neurociências: Desvendando o Sistema Nervoso. Artmed, 2008.']},
-  {code:'NHBQ019-22',nome:'Introdução à Transferência de Calor, Massa e Fluidos',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Condução, convecção e radiação de calor. Difusão de massa. Fundamentos de mecânica dos fluidos.',
-   biblio:['INCROPERA, F. P. et al. Fundamentos de Transferência de Calor e Massa. LTC, 2008.','BIRD, R. B.; STEWART, W. E.; LIGHTFOOT, E. N. Transport Phenomena. Wiley, 2007.']},
-  {code:'NHZ3080-15',nome:'Laboratório de Física Médica',cr:'3 cr.',h:'36h',reg:'0T-3P',
-   ementa:'Experimentos de física médica: dosimetria, detectores de radiação, ultrassom diagnóstico, formação de imagens médicas.',
-   biblio:['KHAN, F. M. The Physics of Radiation Therapy. LWW, 2014.','IAEA. Radiation Protection in the Design of Radiotherapy Facilities. Viena, 2006.']},
-  {code:'NHZ3031-15',nome:'Laboratório de Propriedades Físicas de Materiais',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Medidas experimentais de propriedades elétricas, magnéticas, ópticas e térmicas de materiais.',
-   biblio:['KITTEL, C. Introdução à Física do Estado Sólido. LTC, 2006.','CHAIKIN, P. M.; LUBENSKY, T. C. Principles of Condensed Matter Physics. Cambridge, 1995.']},
-  {code:'NHZ3081-15',nome:'Lasers e Óptica Moderna',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Princípios de amplificação óptica, tipos de lasers, óptica não-linear, holografia, fibras ópticas e comunicações ópticas.',
-   biblio:['SALEH, B. E. A.; TEICH, M. C. Fundamentals of Photonics. 2. ed. Wiley, 2007.','YARIV, A. Quantum Electronics. 3. ed. Wiley, 1989.']},
-  {code:'NHI5015-22',nome:'LIBRAS',cr:'4 cr.',h:'48h',reg:'4T-0P-2E',
-   ementa:'Língua Brasileira de Sinais: gramática, vocabulário, comunicação básica com pessoas surdas. Aspectos culturais da comunidade surda.',
-   biblio:['QUADROS, R. M.; KARNOPP, L. B. Língua de Sinais Brasileira: Estudos Linguísticos. Artmed, 2004.','CAPOVILLA, F. C.; RAPHAEL, W. D. Dicionário Enciclopédico Ilustrado Trilíngue da Língua de Sinais Brasileira. Edusp, 2001.']},
-  {code:'NHBQ009-22',nome:'Ligações Químicas',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Teoria orbital molecular avançada. Ligações covalentes, iônicas, metálicas. Aplicações a materiais e química quântica.',
-   biblio:['LEVINE, I. N. Quantum Chemistry. Pearson, 2013.','ATKINS, P.; DE PAULA, J. Physical Chemistry. Oxford, 2014.']},
-  {code:'NHI2049-13',nome:'Lógica Básica',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Lógica proposicional e de predicados. Dedução natural. Introdução à teoria dos conjuntos formal.',
-   biblio:['MORTARI, C. A. Introdução à Lógica. UNESP, 2001.','ENDERTON, H. B. A Mathematical Introduction to Logic. 2. ed. Academic Press, 2001.']},
-  {code:'ESTO006-17',nome:'Materiais e Suas Propriedades',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Propriedades mecânicas, térmicas, elétricas e ópticas de diferentes classes de materiais e suas aplicações.',
-   biblio:['CALLISTER, W. D.; RETHWISCH, D. G. Ciência e Engenharia de Materiais. LTC, 2012.','ASHBY, M. F. Materials Selection in Mechanical Design. 4. ed. Elsevier, 2011.']},
-  {code:'ESTM006-17',nome:'Materiais Poliméricos',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Estrutura e propriedades de polímeros. Síntese, processamento, degradação, reciclagem e aplicações.',
-   biblio:['CANEVAROLO, S. V. Ciência dos Polímeros. Artliber, 2006.','YOUNG, R. J.; LOVELL, P. A. Introduction to Polymers. 3. ed. CRC Press, 2011.']},
-  {code:'NHT3069-15',nome:'Mecânica Clássica II',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Formalismo Lagrangiano e Hamiltoniano. Princípio variacional. Colchetes de Poisson, transformações canônicas, equação de Hamilton-Jacobi.',
-   biblio:['GOLDSTEIN, H.; POOLE, C.; SAFKO, J. Classical Mechanics. 3. ed. Addison-Wesley, 2002.','LEMOS, N. A. Mecânica Analítica. 2. ed. Livraria da Física, 2007.']},
-  {code:'NHZ3075-15',nome:'Mecânica Clássica III',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Dinâmica de corpos rígidos. Pequenas oscilações e modos normais. Teoria de perturbação. Introdução a sistemas não lineares e caos.',
-   biblio:['GOLDSTEIN, H.; POOLE, C.; SAFKO, J. Classical Mechanics. Addison-Wesley, 2002.','THORNTON, S. T.; MARION, J. B. Classical Dynamics of Particles and Systems. Brooks Cole, 2004.']},
-  {code:'ESTO015-17',nome:'Mecânica dos Fluidos I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Estática e dinâmica dos fluidos. Equação de Bernoulli. Viscosidade, turbulência, escoamento externo e interno.',
-   biblio:['FOX, R. W.; McDONALD, A. T.; PRITCHARD, P. J. Introdução à Mecânica dos Fluidos. LTC, 2014.','WHITE, F. M. Fluid Mechanics. 8. ed. McGraw-Hill, 2015.']},
-  {code:'ESTO008-17',nome:'Mecânica dos Sólidos I',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Tensão, deformação e elasticidade linear. Análise estrutural estática. Flexão, torção e deflexão de vigas.',
-   biblio:['HIBBELER, R. C. Resistência dos Materiais. Pearson, 2010.','BEER, F. P. et al. Mecânica dos Materiais. McGraw-Hill, 2011.']},
-  {code:'NHBP005-23',nome:'Mecânica Estatística I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Revisão de termodinâmica. Ensembles microcanônico, canônico e gran-canônico. Gases ideais clássicos e quânticos: estatísticas de Bose-Einstein e Fermi-Dirac.',
-   biblio:['SALINAS, S. R. A. Introdução à Física Estatística. Edusp, 1999.','PATHRIA, R. K.; BEALE, P. D. Statistical Mechanics. 3. ed. Elsevier, 2011.']},
-  {code:'NHBP006-23',nome:'Mecânica Estatística II',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Gases reais. Transições de fase. Modelo de Ising. Teoria cinética dos gases, equação de Boltzmann. Métodos estocásticos: Langevin, Fokker-Planck.',
-   biblio:['SALINAS, S. R. A. Introdução à Física Estatística. Edusp, 1999.','GREINER, W. et al. Thermodynamics and Statistical Mechanics. Springer, 2004.']},
-  {code:'NHZ3077-15',nome:'Mecânica Quântica III',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Teoria de espalhamento. Partículas idênticas. Operador densidade. Representação de Heisenberg e de interação. Integrais de caminho.',
-   biblio:['COHEN-TANNOUDJI, C.; DIU, B.; LALOË, F. Quantum Mechanics. Wiley, 1977.','SAKURAI, J. J.; NAPOLITANO, J. Modern Quantum Mechanics. 2. ed. Cambridge, 2020.']},
-  {code:'NHBP009-23',nome:'Mecânica Quântica IV',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Mecânica quântica relativística. Equação de Dirac. Segunda quantização. Quantização do campo eletromagnético.',
-   biblio:['SAKURAI, J. J.; NAPOLITANO, J. Modern Quantum Mechanics. Cambridge, 2020.','FETTER, A. L.; WALECKA, J. D. Quantum Theory of Many-Particle Systems. Dover, 2003.']},
-  {code:'ESTS011-17',nome:'Métodos Computacionais para Análise Estrutural',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Método dos elementos finitos. Análise estática e dinâmica de estruturas. Uso de softwares de simulação.',
-   biblio:['ZIENKIEWICZ, O. C.; TAYLOR, R. L. The Finite Element Method. 6. ed. Elsevier, 2005.','BATHE, K.-J. Finite Element Procedures. Prentice Hall, 2006.']},
-  {code:'NHZ3041-15',nome:'Métodos de Formação de Imagem e de Inspeção Nuclear',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Tomografia, radiografia, cintilografia. Interação radiação-matéria. Detectores e processamento digital de imagens.',
-   biblio:['BUSHBERG, J. T. et al. The Essential Physics of Medical Imaging. LWW, 2011.','KNOLL, G. F. Radiation Detection and Measurement. 4. ed. Wiley, 2010.']},
-  {code:'NHZ3042-15',nome:'Microscopia Eletrônica',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Microscopia eletrônica de transmissão (TEM) e varredura (MEV). Microscopia de força atômica (AFM). Preparação de amostras e análise de imagens.',
-   biblio:['WILLIAMS, D. B.; CARTER, C. B. Transmission Electron Microscopy. 2. ed. Springer, 2009.','GOLDSTEIN, J. et al. Scanning Electron Microscopy and X-Ray Microanalysis. Springer, 2003.']},
-  {code:'MCNC002-23',nome:'Neurociência Teórica e Computacional',cr:'4 cr.',h:'48h',reg:'0T-4P',
-   ementa:'Modelos de neurônios, redes neurais biológicas, dinâmica de populações, aprendizado hebbiano e plasticidade sináptica.',
-   biblio:['DAYAN, P.; ABBOTT, L. F. Theoretical Neuroscience. MIT Press, 2001.','GERSTNER, W. et al. Neuronal Dynamics. Cambridge, 2014.']},
-  {code:'NHZ3043-15',nome:'Noções de Astronomia e Cosmologia',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Sistema solar, estrelas, galáxias, cosmologia básica. Distâncias astronômicas, evolução estelar, Big Bang.',
-   biblio:['SEEDS, M. A.; BACKMAN, D. Foundations of Astronomy. Cengage, 2015.','COMINS, N. F.; KAUFMANN, W. J. Discovering the Universe. Freeman, 2011.']},
-  {code:'NHT3044-15',nome:'Óptica',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Óptica geométrica e ondulatória. Interferência, difração, polarização. Instrumentos ópticos e aplicações.',
-   biblio:['HECHT, E. Óptica. 4. ed. Pearson, 2002.','BORN, M.; WOLF, E. Principles of Optics. 7. ed. Cambridge, 1999.']},
-  {code:'MCNC003-23',nome:'Processamento de Sinais Neurais',cr:'4 cr.',h:'48h',reg:'0T-4P',
-   ementa:'Técnicas de análise de sinais EEG/LFP. Filtragem, análise espectral, decodificação neural e interfaces cérebro-máquina.',
-   biblio:['DAYAN, P.; ABBOTT, L. F. Theoretical Neuroscience. MIT Press, 2001.','NUNEZ, P. L.; SRINIVASAN, R. Electric Fields of the Brain. Oxford, 2006.']},
-  {code:'MCTA028-15',nome:'Programação Estruturada',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Algoritmos e lógica de programação. Linguagem C. Estruturas de dados básicas e melhores práticas.',
-   biblio:['KERNIGHAN, B. W.; RITCHIE, D. M. The C Programming Language. 2. ed. Prentice Hall, 1988.','DEITEL, H. M.; DEITEL, P. J. C: How to Program. Prentice Hall, 2013.']},
-  {code:'MCTA018-13',nome:'Programação Orientada a Objetos',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Paradigma orientado a objetos. Classes, herança, polimorfismo, encapsulamento. Java ou Python.',
-   biblio:['ECKEL, B. Thinking in Java. 4. ed. Prentice Hall, 2006.','DEITEL, P.; DEITEL, H. Java: How to Program. Pearson, 2014.']},
-  {code:'ESTM019-17',nome:'Propriedades Elétricas, Magnéticas e Ópticas',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Dielétricos, ferroelétricos, magnetismo, supercondutividade, óptica de materiais. Aplicações em dispositivos.',
-   biblio:['KASAP, S. O. Principles of Electronic Materials and Devices. 3. ed. McGraw-Hill, 2006.','JILES, D. Introduction to Magnetism and Magnetic Materials. 2. ed. CRC, 1998.']},
-  {code:'NHZ3085-15',nome:'Propriedades Magnéticas e Eletrônicas',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Medidas experimentais de propriedades magnéticas e eletrônicas: efeito Hall, susceptibilidade, transporte eletrônico.',
-   biblio:['KITTEL, C. Introdução à Física do Estado Sólido. LTC, 2006.','BLUNDELL, S. Magnetism in Condensed Matter. Oxford, 2001.']},
-  {code:'ESTM010-17',nome:'Propriedades Mecânicas e Térmicas',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Elasticidade, plasticidade, creep, fadiga. Condutividade térmica, calor específico, dilatação térmica de materiais.',
-   biblio:['CALLISTER, W. D. Ciência e Engenharia de Materiais. LTC, 2012.','ASHBY, M. F. Materials Selection in Mechanical Design. Elsevier, 2011.']},
-  {code:'NHZ4038-15',nome:'Química dos Materiais',cr:'6 cr.',h:'72h',reg:'4T-2P',
-   ementa:'Síntese e caracterização química de materiais. Métodos sol-gel, CVD, técnicas de deposição. Nanomateriais.',
-   biblio:['WEST, A. R. Solid State Chemistry and its Applications. 2. ed. Wiley, 2014.','SHRIVER, D. F.; ATKINS, P. W. Inorganic Chemistry. 5. ed. Freeman, 2010.']},
-  {code:'ESZE038-17',nome:'Reações Nucleares',cr:'3 cr.',h:'36h',reg:'3T-0P',
-   ementa:'Tipos de reações nucleares. Seção de choque, taxa de reação. Fissão, fusão, reações de transferência e captura.',
-   biblio:['KRANE, K. S. Introductory Nuclear Physics. Wiley, 1988.','BLATT, J. M.; WEISSKOPF, V. F. Theoretical Nuclear Physics. Dover, 1991.']},
-  {code:'NHBP012-23',nome:'Relatividade Restrita',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Postulados da relatividade, transformações de Lorentz, dinâmica relativística, quadrivetores, eletrodinâmica covariante.',
-   biblio:['TAYLOR, E. F.; WHEELER, J. A. Spacetime Physics. 2. ed. Freeman, 1992.','RINDLER, W. Introduction to Special Relativity. 2. ed. Oxford, 1991.']},
-  {code:'NHZ3052-15',nome:'Tecnologia do Vácuo e Criogenia',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Sistemas de vácuo: bombas, medidores, câmaras. Criogenia: nitrogênio e hélio líquido, isolamento térmico, supercondutores.',
-   biblio:['LAFFERTY, J. M. Foundations of Vacuum Science and Technology. Wiley, 1998.','WHITE, G. K. Experimental Techniques in Low-Temperature Physics. 3. ed. Oxford, 1979.']},
-  {code:'NHZ3053-15',nome:'Teoria Clássica dos Campos',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Lagrangianos e Hamiltonianos de campos. Simetrias e teorema de Noether. Eletrodinâmica como teoria de campos.',
-   biblio:['LANDAU, L. D.; LIFSHITZ, E. M. The Classical Theory of Fields. 4. ed. Elsevier, 1987.','JACKSON, J. D. Classical Electrodynamics. 3. ed. Wiley, 1999.']},
-  {code:'NHZ3056-15',nome:'Teoria de Grupos em Física',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Grupos de simetria, representações, caracteres. Aplicações em mecânica quântica, física de partículas e cristalografia.',
-   biblio:['GEORGI, H. Lie Algebras in Particle Physics. 2. ed. Westview, 1999.','HAMERMESH, M. Group Theory and Its Application to Physical Problems. Dover, 1989.']},
-  {code:'ESTO014-17',nome:'Termodinâmica Aplicada I',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Ciclos termodinâmicos de potência e refrigeração. Máquinas de vapor, motores a gás, análise de eficiência energética.',
-   biblio:['ÇENGEL, Y. A.; BOLES, M. A. Termodinâmica. 7. ed. McGraw-Hill, 2013.','MORAN, M. J. et al. Fundamentals of Engineering Thermodynamics. 8. ed. Wiley, 2014.']},
-  {code:'ESTM018-17',nome:'Termodinâmica de Materiais',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Equilíbrio de fases, diagramas de fase binários e ternários, termodinâmica de misturas e soluções, potencial químico.',
-   biblio:['PORTER, D. A.; EASTERLING, K. E. Phase Transformations in Metals and Alloys. 3. ed. CRC, 2009.','HILLERT, M. Phase Equilibria, Phase Diagrams and Phase Transformations. Cambridge, 2008.']},
-  {code:'ESTM009-17',nome:'Termodinâmica Estatística de Materiais',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Mecânica estatística aplicada a materiais: defeitos, difusão, ordenamento e transições de fase em sólidos.',
-   biblio:['DILL, K.; BROMBERG, S. Molecular Driving Forces. 2. ed. Garland, 2011.','SHEWMON, P. Diffusion in Solids. 2. ed. TMS, 2016.']},
-  {code:'NHBQ016-22',nome:'Termodinâmica Química',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Leis da termodinâmica aplicadas a reações químicas. Energia livre de Gibbs, equilíbrio químico, eletroquímica.',
-   biblio:['ATKINS, P.; DE PAULA, J. Physical Chemistry. 10. ed. Oxford, 2014.','CASTELLAN, G. W. Físico-Química. 3. ed. LTC, 1986.']},
-  {code:'ESTM003-17',nome:'Tópicos Computacionais em Materiais',cr:'4 cr.',h:'48h',reg:'2T-2P',
-   ementa:'Simulação computacional de materiais: DFT, dinâmica molecular, Monte Carlo. Softwares de simulação (VASP, LAMMPS, Quantum ESPRESSO).',
-   biblio:['FRENKEL, D.; SMIT, B. Understanding Molecular Simulation. 2. ed. Academic Press, 2002.','MARTIN, R. M. Electronic Structure: Basic Theory and Practical Methods. Cambridge, 2004.']},
-  {code:'NHZ3058-15',nome:'Tópicos em Física Experimental',cr:'4 cr.',h:'48h',reg:'1T-3P',
-   ementa:'Experimentos avançados em física. Temas variados de acordo com a oferta do quadrimestre.',
-   biblio:['MELISSINOS, A. C.; NAPOLITANO, J. Experiments in Modern Physics. 2. ed. Academic Press, 2003.','SQUIRES, G. L. Practical Physics. 4. ed. Cambridge, 2001.']},
-  {code:'NHZ3057-15',nome:'Tópicos em Física Teórica',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Tópicos avançados em física teórica conforme oferta do quadrimestre. Conteúdo varia com o professor.',
-   biblio:['Bibliografia indicada pelo professor responsável conforme conteúdo do quadrimestre.']},
-  {code:'MCBM012-23',nome:'Topologia',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Espaços topológicos, continuidade, compacidade, conexidade, homeomorfismos. Introdução à topologia algébrica.',
-   biblio:['MUNKRES, J. R. Topology. 2. ed. Pearson, 2000.','LIMA, E. L. Elementos de Topologia Geral. SBM, 2009.']},
-  {code:'ESTS018-17',nome:'Transferência de Calor em Sistemas Aeroespaciais',cr:'4 cr.',h:'48h',reg:'3T-1P',
-   ementa:'Condução, convecção e radiação de calor em condições extremas. Aplicações em reentrada atmosférica e sistemas aeroespaciais.',
-   biblio:['INCROPERA, F. P. et al. Fundamentos de Transferência de Calor e Massa. LTC, 2008.','ANDERSON, J. D. Hypersonic and High Temperature Gas Dynamics. AIAA, 2006.']},
-  {code:'ESTI003-17',nome:'Transformadas em Sinais e Sistemas Lineares',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Transformadas de Fourier, Laplace e Z em engenharia. Filtragem, modulação, sistemas lineares invariantes no tempo.',
-   biblio:['OPPENHEIM, A. V.; WILLSKY, A. S. Signals and Systems. 2. ed. Prentice Hall, 1997.','HAYKIN, S.; VAN VEEN, B. Signals and Systems. 2. ed. Wiley, 2003.']},
-  {code:'ESTS008-17',nome:'Vibrações',cr:'4 cr.',h:'48h',reg:'4T-0P',
-   ementa:'Vibrações livres e forçadas de sistemas discretos e contínuos. Amortecimento, ressonância, análise modal.',
-   biblio:['RAO, S. S. Mechanical Vibrations. 5. ed. Pearson, 2010.','INMAN, D. J. Engineering Vibrations. 4. ed. Pearson, 2013.']}
-];
-
-function buildOLCards() {
-  var grid = document.getElementById('ol-cards');
-  if (!grid || grid.children.length > 0) return;
-  OL_DATA.forEach(function(d) {
-    var card = document.createElement('div');
-    card.className = 'ol-card';
-    card.dataset.search = (d.code + ' ' + d.nome).toLowerCase();
-    card.innerHTML = '<div class="ol-card-code">'+d.code+'</div>'
-      +'<div class="ol-card-name">'+d.nome+'</div>'
-      +'<div class="ol-card-meta"><span class="ol-card-cr">'+d.cr+' · '+d.reg+'</span></div>';
-    card.onclick = function() { openOLModal(d); };
-    grid.appendChild(card);
-  });
-  document.getElementById('ol-count').textContent = OL_DATA.length + ' disciplinas';
-}
-
-function filterOLCards() {
-  var q = document.getElementById('ol-search').value.toLowerCase();
-  var cards = document.querySelectorAll('#ol-cards .ol-card');
-  var count = 0;
-  cards.forEach(function(c) {
-    var show = !q || c.dataset.search.indexOf(q) >= 0;
-    c.style.display = show ? '' : 'none';
-    if (show) count++;
-  });
-  document.getElementById('ol-count').textContent = count + ' disciplina' + (count!==1?'s':'');
-}
-
-function openOLModal(d) {
-  document.getElementById('mstripe').className = 'mstripe s-opt';
-  document.getElementById('mstripe').style.background = 'var(--pur)';
-  document.getElementById('mcode').textContent = d.code;
-  var pill = document.getElementById('mpill');
-  pill.textContent = 'Opção Limitada';
-  pill.style.color = 'var(--pur)';
-  pill.style.borderColor = 'var(--pur)';
-  pill.style.background = 'rgba(139,92,246,.15)';
-  document.getElementById('mtitle').textContent = d.nome;
-  document.getElementById('mementa').textContent = d.ementa;
-  document.getElementById('mobjetivo').textContent = '';
-  document.getElementById('mrec').textContent = d.cr + ' · ' + d.h + ' · ' + d.reg;
-  var chips = document.getElementById('mchips');
-  chips.innerHTML = '<span class="chip">'+d.cr+'</span><span class="chip">'+d.h+'</span><span class="chip">'+d.reg+'</span>';
-  // Fix labels
-  document.querySelector('#mementa').closest('.msec').querySelector('h3').textContent = 'Ementa';
-  document.querySelector('#mobjetivo').closest('.msec').querySelector('h3').textContent = '';
-  document.querySelector('#mrec').closest('.msec').querySelector('h3').textContent = 'Créditos / Regime';
-  document.querySelector('#mbiblio').closest('.msec').querySelector('h3').textContent = 'Bibliografia';
-  var bl = document.getElementById('mbiblio');
-  bl.innerHTML = '';
-  (d.biblio||[]).forEach(function(b){ var li=document.createElement('li'); li.textContent=b; bl.appendChild(li); });
-  var nc = d.code.split('-')[0];
-  document.getElementById('mbtn-next').href = 'https://next.ufabc.edu.br/graduacao/disciplinas?q=' + nc;
-  document.getElementById('overlay').classList.add('open');
-  document.body.style.overflow='hidden';
-}
-
-document.addEventListener('DOMContentLoaded', function(){ buildOLCards(); });
-setTimeout(function(){ buildOLCards(); }, 100);
-
-</script>
+<button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i data-lucide="arrow-up"></i>
+</button>
+<script>lucide.createIcons();</script>
+<script src="data.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
